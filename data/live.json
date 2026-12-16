@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T04:17:18Z",
+  "generatedAt": "2026-12-16T19:25:32Z",
   "generator": "scripts/fetch_data.py",
   "notes": [
     "Trend signals are public stand-ins (Wikipedia pageviews, YouTube RSS, Google Trends web data). They are not Insights Finder or Brand Pulse output; in the pilot those products replace them.",
@@ -12,18 +12,17 @@
   "benchNote": "Illustrative bench of 16 real public YouTube channels found through public YouTube search (not through YouTube Creator Partnerships). No channel has any known relationship with Brooks. Rates, fees and turnaround are not public and are not in this file.",
   "summary": {
     "creators": 16,
-    "creatorsStale": 10,
-    "trends": 55,
+    "creatorsStale": 0,
+    "trends": 60,
     "trendsStale": 0,
     "sourcesOk": [
+      "youtube_rss",
       "youtube_pages",
       "wikimedia",
       "mediawiki",
       "google_trends"
     ],
-    "sourcesPartial": [
-      "youtube_rss"
-    ],
+    "sourcesPartial": [],
     "sourcesFailed": []
   },
   "sources": [
@@ -31,22 +30,11 @@
       "id": "youtube_rss",
       "name": "YouTube channel RSS feeds",
       "url": "https://www.youtube.com/feeds/videos.xml",
-      "status": "partial",
-      "ok": 8,
-      "failed": 11,
-      "lastSuccess": "2026-12-16T04:17:18Z",
-      "errors": [
-        "@PhilyBowden: HTTP 503",
-        "@BenIsRunning: HTTP 503",
-        "@JeffPelletier: HTTP 503",
-        "@Run4Adventure: HTTP 503",
-        "@noahanderson14: HTTP 503",
-        "@allie_ostrander: HTTP 503",
-        "@hannahtrenches: HTTP 503",
-        "@JamesDunne: HTTP 503",
-        "@RunBetterwithAsh: HTTP 503",
-        "@andirenay: HTTP 503"
-      ],
+      "status": "ok",
+      "ok": 19,
+      "failed": 0,
+      "lastSuccess": "2026-12-16T19:25:32Z",
+      "errors": [],
       "note": "Latest 15 uploads per channel with public view counts. Server-side only (no CORS)."
     },
     {
@@ -56,7 +44,7 @@
       "status": "ok",
       "ok": 16,
       "failed": 0,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "errors": [],
       "note": "Subscriber text read from the channel page header; the channel ID on the page must match."
     },
@@ -67,7 +55,7 @@
       "status": "ok",
       "ok": 30,
       "failed": 0,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "errors": [],
       "note": "English Wikipedia daily pageviews, agent=user. Also callable from a browser with a plain fetch()."
     },
@@ -78,7 +66,7 @@
       "status": "ok",
       "ok": 1,
       "failed": 0,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "errors": [],
       "note": "Flags configured article titles that were renamed or deleted."
     },
@@ -89,7 +77,7 @@
       "status": "ok",
       "ok": 15,
       "failed": 0,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "errors": [],
       "note": "Best effort: rate-limited (HTTP 429) and untested from GitHub Actions IPs. Last good values are kept and marked stale on failure."
     }
@@ -108,95 +96,100 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCe43pe3w4L6w3tNMRkWiJBA",
       "feedAuthor": "kofuzi",
       "feedEntries": 15,
-      "medianViews15": 48838,
-      "uploads30d": 12,
+      "medianViews15": 49367,
+      "uploads30d": 11,
       "uploads30dIsFloor": false,
       "shortsInLast15": 0,
-      "daysSinceLastUpload": 0.7,
+      "daysSinceLastUpload": 1.3,
       "latestVideos": [
         {
           "title": "Brooks Glycerin Max 3",
           "videoId": "hKQm-Beg0Os",
           "published": "2026-12-15T12:30:39Z",
-          "views": 15029,
+          "views": 20358,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=hKQm-Beg0Os",
-          "ageDays": 0.66,
-          "viewsPerDay": null
+          "ageDays": 1.29,
+          "viewsPerDay": 15805,
+          "viewsSincePrev": {
+            "gained": 5329,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
+          }
         },
         {
           "title": "the running event 2026 - TRE",
           "videoId": "JrxjWa6cvrI",
           "published": "2026-12-12T20:02:17Z",
-          "views": 44644,
+          "views": 46674,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=JrxjWa6cvrI",
-          "ageDays": 3.34,
-          "viewsPerDay": 13351,
+          "ageDays": 3.97,
+          "viewsPerDay": 11743,
           "viewsSincePrev": {
-            "gained": 4367,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 2030,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "ASICS Nimbus 29",
           "videoId": "IFVlCz9y3Pw",
           "published": "2026-12-08T15:29:25Z",
-          "views": 48838,
+          "views": 49367,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=IFVlCz9y3Pw",
-          "ageDays": 7.53,
-          "viewsPerDay": 6483,
+          "ageDays": 8.16,
+          "viewsPerDay": 6047,
           "viewsSincePrev": {
-            "gained": 917,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 529,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "thanksgiving - norwegian singles method w6",
           "videoId": "2q2Th6wsusk",
           "published": "2026-12-06T16:43:17Z",
-          "views": 26125,
+          "views": 26238,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=2q2Th6wsusk",
-          "ageDays": 9.48,
-          "viewsPerDay": 2755,
+          "ageDays": 10.11,
+          "viewsPerDay": 2595,
           "viewsSincePrev": {
-            "gained": 265,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 113,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "Saucony Endorphin Zenith",
           "videoId": "ARWNvJIxHko",
           "published": "2026-12-02T14:00:05Z",
-          "views": 53035,
+          "views": 53175,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=ARWNvJIxHko",
-          "ageDays": 13.6,
-          "viewsPerDay": 3901,
+          "ageDays": 14.23,
+          "viewsPerDay": 3738,
           "viewsSincePrev": {
-            "gained": 192,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 140,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-16T04:17:18Z",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
       "feedStale": false,
-      "feedLastSuccess": "2026-12-16T04:17:18Z",
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 244000,
       "subscribersText": "244K subscribers",
       "subscribersSource": "https://www.youtube.com/@kofuzi/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z"
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "doctorsofrunning",
@@ -211,95 +204,100 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpUtRsyAx5rluUDmF4k_gHw",
       "feedAuthor": "Doctors of Running",
       "feedEntries": 15,
-      "medianViews15": 7495,
+      "medianViews15": 9115,
       "uploads30d": 11,
       "uploads30dIsFloor": false,
       "shortsInLast15": 1,
-      "daysSinceLastUpload": 0.5,
+      "daysSinceLastUpload": 1.1,
       "latestVideos": [
         {
           "title": "adidas adizero EVO SL 2 after 100 Miles",
           "videoId": "n_7_Qeqi8ns",
           "published": "2026-12-15T17:05:55Z",
-          "views": 6421,
+          "views": 12035,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=n_7_Qeqi8ns",
-          "ageDays": 0.47,
-          "viewsPerDay": null
+          "ageDays": 1.1,
+          "viewsPerDay": 10971,
+          "viewsSincePrev": {
+            "gained": 5614,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
+          }
         },
         {
           "title": "How to Choose Your Racing Shoe? Best Options for 5k, 10k, Half, and Full Marathon",
           "videoId": "1ccx7Yzq5m4",
           "published": "2026-12-13T14:49:45Z",
-          "views": 6528,
+          "views": 6783,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=1ccx7Yzq5m4",
-          "ageDays": 2.56,
-          "viewsPerDay": 2549,
+          "ageDays": 3.19,
+          "viewsPerDay": 2125,
           "viewsSincePrev": {
-            "gained": 534,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 255,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "Most Underrated Shoes of 2026, Best Brand of the Year?",
           "videoId": "vJbSm7-sBVQ",
           "published": "2026-12-06T14:00:15Z",
-          "views": 8995,
+          "views": 9115,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=vJbSm7-sBVQ",
-          "ageDays": 9.6,
-          "viewsPerDay": 937,
+          "ageDays": 10.23,
+          "viewsPerDay": 891,
           "viewsSincePrev": {
-            "gained": 193,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 120,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "I Ran 100 Miles in the Veloci Featherweight. And I Loved It?",
           "videoId": "ViJhQsuJRXE",
           "published": "2026-12-02T09:00:05Z",
-          "views": 2518,
+          "views": 2531,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=ViJhQsuJRXE",
-          "ageDays": 13.8,
-          "viewsPerDay": 182,
+          "ageDays": 14.43,
+          "viewsPerDay": 175,
           "viewsSincePrev": {
-            "gained": 25,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 13,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "New Balance Rebel Run v6 Review + Comparisons",
           "videoId": "48dbhTPmFiI",
           "published": "2026-12-01T14:00:38Z",
-          "views": 11799,
+          "views": 11855,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=48dbhTPmFiI",
-          "ageDays": 14.59,
-          "viewsPerDay": 808,
+          "ageDays": 15.23,
+          "viewsPerDay": 779,
           "viewsSincePrev": {
-            "gained": 106,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 56,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-16T04:17:18Z",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
       "feedStale": false,
-      "feedLastSuccess": "2026-12-16T04:17:18Z",
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 51400,
       "subscribersText": "51.4K subscribers",
       "subscribersSource": "https://www.youtube.com/@DoctorsofRunning/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z"
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "keltieoconnor",
@@ -314,100 +312,100 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9zEqIwv7yPQ8IlzNYpB_Aw",
       "feedAuthor": "Keltie O'Connor",
       "feedEntries": 15,
-      "medianViews15": 92044,
+      "medianViews15": 92151,
       "uploads30d": 10,
       "uploads30dIsFloor": false,
       "shortsInLast15": 8,
-      "daysSinceLastUpload": 2.5,
+      "daysSinceLastUpload": 3.1,
       "latestVideos": [
         {
           "title": "What my Fiancé texted me during my marathon 😅",
           "videoId": "_yPWsqJrGe0",
           "published": "2026-12-13T16:00:16Z",
-          "views": 48971,
+          "views": 50252,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/_yPWsqJrGe0",
-          "ageDays": 2.51,
-          "viewsPerDay": 19496,
+          "ageDays": 3.14,
+          "viewsPerDay": 15991,
           "viewsSincePrev": {
-            "gained": 2848,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 1281,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "11 Easy Healthy Habits to Lock in for 2027",
           "videoId": "cxkTHjeltTE",
           "published": "2026-12-12T16:00:19Z",
-          "views": 108074,
+          "views": 113003,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=cxkTHjeltTE",
-          "ageDays": 3.51,
-          "viewsPerDay": 30775,
+          "ageDays": 4.14,
+          "viewsPerDay": 27279,
           "viewsSincePrev": {
-            "gained": 11589,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 4929,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "What no one tells you happens after a race",
           "videoId": "bO2n9Se2RZg",
           "published": "2026-12-06T15:00:14Z",
-          "views": 19041,
+          "views": 19192,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/bO2n9Se2RZg",
-          "ageDays": 9.55,
-          "viewsPerDay": 1993,
+          "ageDays": 10.18,
+          "viewsPerDay": 1884,
           "viewsSincePrev": {
-            "gained": 356,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 151,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "The Popular Fitness Trends you Should Skip in 2027",
           "videoId": "WDmcbzMyLTQ",
           "published": "2026-12-05T16:00:15Z",
-          "views": 122675,
+          "views": 123782,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=WDmcbzMyLTQ",
-          "ageDays": 10.51,
-          "viewsPerDay": 11670,
+          "ageDays": 11.14,
+          "viewsPerDay": 11109,
           "viewsSincePrev": {
-            "gained": 1547,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 1107,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "The ONLY reason to run a marathon",
           "videoId": "1YslvnMGhqw",
           "published": "2026-11-29T15:00:12Z",
-          "views": 92044,
+          "views": 92151,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/1YslvnMGhqw",
-          "ageDays": 16.55,
-          "viewsPerDay": 5560,
+          "ageDays": 17.18,
+          "viewsPerDay": 5363,
           "viewsSincePrev": {
-            "gained": 182,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 107,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-16T04:17:18Z",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
       "feedStale": false,
-      "feedLastSuccess": "2026-12-16T04:17:18Z",
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 776000,
       "subscribersText": "776K subscribers",
-      "subscribersSource": "https://www.youtube.com/@KeltieOConnor (channel page header)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersSource": "https://www.youtube.com/@KeltieOConnor/about (aboutChannelViewModel)",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z"
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "nk-medani",
@@ -420,100 +418,100 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNhvxFNlvV3RwR7f3TdAunA",
       "feedAuthor": "NK Medani",
       "feedEntries": 15,
-      "medianViews15": 8983,
+      "medianViews15": 8984,
       "uploads30d": 4,
       "uploads30dIsFloor": false,
       "shortsInLast15": 1,
-      "daysSinceLastUpload": 2.3,
+      "daysSinceLastUpload": 3.0,
       "latestVideos": [
         {
           "title": "“LOCK IN” before 2027❄️🎧💸 week of winter arc, running a 5k every day (& half marathon training??)",
           "videoId": "HSzzwyrnAFo",
           "published": "2026-12-13T20:00:21Z",
-          "views": 5064,
+          "views": 5581,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=HSzzwyrnAFo",
-          "ageDays": 2.35,
-          "viewsPerDay": 2159,
+          "ageDays": 2.98,
+          "viewsPerDay": 1875,
           "viewsSincePrev": {
-            "gained": 744,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 517,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "HOBBYMAXXING will cure your depression. this is your hack to never be bored (part 6)🩷",
           "videoId": "byADF5SFA3Y",
           "published": "2026-12-06T20:00:24Z",
-          "views": 27508,
+          "views": 28920,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=byADF5SFA3Y",
-          "ageDays": 9.35,
-          "viewsPerDay": 2944,
+          "ageDays": 9.98,
+          "viewsPerDay": 2899,
           "viewsSincePrev": {
-            "gained": 3197,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 1412,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "“LOCK IN” before 2027❄️🎧💸 week of winter arc, cozy days, no scroll sunday, running, bake with me",
           "videoId": "paB14Ue0c2M",
           "published": "2026-11-29T20:00:08Z",
-          "views": 7414,
+          "views": 7425,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=paB14Ue0c2M",
-          "ageDays": 16.35,
-          "viewsPerDay": 454,
+          "ageDays": 16.98,
+          "viewsPerDay": 437,
           "viewsSincePrev": {
-            "gained": 23,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 11,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "\"LOCK IN\" before 2027❄️🎧💸 week of winter arc, healthy meals, morning routine, hibernation (part 1)",
           "videoId": "EBnWyo4a000",
           "published": "2026-11-22T20:00:14Z",
-          "views": 14507,
+          "views": 14527,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=EBnWyo4a000",
-          "ageDays": 23.35,
-          "viewsPerDay": 621,
+          "ageDays": 23.98,
+          "viewsPerDay": 606,
           "viewsSincePrev": {
-            "gained": 33,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 20,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "HOBBYMAXXING will cure your depression. this is your hack to never be bored (part 5)🩷",
           "videoId": "3SqaHQ9CS18",
           "published": "2026-11-15T20:00:27Z",
-          "views": 26040,
+          "views": 26081,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=3SqaHQ9CS18",
-          "ageDays": 30.35,
-          "viewsPerDay": 858,
+          "ageDays": 30.98,
+          "viewsPerDay": 842,
           "viewsSincePrev": {
-            "gained": 84,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 41,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-16T04:17:18Z",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
       "feedStale": false,
-      "feedLastSuccess": "2026-12-16T04:17:18Z",
-      "subscribers": 28700,
-      "subscribersText": "28.7K subscribers",
-      "subscribersSource": "https://www.youtube.com/@nk.medani (channel page header)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
+      "subscribers": 28800,
+      "subscribersText": "28.8K subscribers",
+      "subscribersSource": "https://www.youtube.com/@nk.medani/about (aboutChannelViewModel)",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z"
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "philybowden",
@@ -526,101 +524,100 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzCCsm1ry8no4j-gS6TgySQ",
       "feedAuthor": "Phily Bowden",
       "feedEntries": 15,
-      "medianViews15": 154022,
+      "medianViews15": 154104,
       "uploads30d": 6,
       "uploads30dIsFloor": false,
       "shortsInLast15": 7,
-      "daysSinceLastUpload": 2.5,
+      "daysSinceLastUpload": 4.0,
       "latestVideos": [
         {
           "title": "then vs now",
           "videoId": "Hjwa7cGYqNY",
           "published": "2026-12-12T19:00:36Z",
-          "views": 90488,
+          "views": 99922,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/Hjwa7cGYqNY",
-          "ageDays": 2.48,
-          "viewsPerDay": 36469,
+          "ageDays": 4.02,
+          "viewsPerDay": 24873,
           "viewsSincePrev": {
-            "gained": 17639,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 9434,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "Tell me you're British, without telling me you're British...",
           "videoId": "1f4kSFYE5_Q",
           "published": "2026-12-11T00:00:37Z",
-          "views": 70143,
+          "views": 72408,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/1f4kSFYE5_Q",
-          "ageDays": 4.27,
-          "viewsPerDay": 16416,
+          "ageDays": 5.81,
+          "viewsPerDay": 12465,
           "viewsSincePrev": {
-            "gained": 3619,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 2265,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "Doing My Next Marathon VERY Differently",
           "videoId": "WAFqUxLI8kY",
           "published": "2026-12-10T19:00:02Z",
-          "views": 171726,
+          "views": 180873,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=WAFqUxLI8kY",
-          "ageDays": 4.48,
-          "viewsPerDay": 38318,
+          "ageDays": 6.02,
+          "viewsPerDay": 30057,
           "viewsSincePrev": {
-            "gained": 11456,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 9147,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "Should I FIRE him?",
           "videoId": "Y81th1JKBFk",
           "published": "2026-12-09T19:51:08Z",
-          "views": 98232,
+          "views": 101967,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/Y81th1JKBFk",
-          "ageDays": 5.45,
-          "viewsPerDay": 18037,
+          "ageDays": 6.98,
+          "viewsPerDay": 14604,
           "viewsSincePrev": {
-            "gained": 4128,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 3735,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "I nearly didn’t upload this.",
           "videoId": "b1q4x4TET00",
           "published": "2026-11-29T19:00:24Z",
-          "views": 260603,
+          "views": 261377,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=b1q4x4TET00",
-          "ageDays": 15.48,
-          "viewsPerDay": 16833,
+          "ageDays": 17.02,
+          "viewsPerDay": 15359,
           "viewsSincePrev": {
-            "gained": 1036,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 774,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-15T06:33:34Z",
-      "feedStale": true,
-      "feedLastSuccess": "2026-12-15T06:33:34Z",
-      "feedError": "HTTP 503",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
+      "feedStale": false,
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 231000,
       "subscribersText": "231K subscribers",
       "subscribersSource": "https://www.youtube.com/@PhilyBowden/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
-      "stale": true,
-      "lastSuccess": "2026-12-15T06:33:34Z"
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "benisrunning",
@@ -633,101 +630,95 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-vlZFFRyWKx-d3LpoAhNfg",
       "feedAuthor": "Ben Is Running",
       "feedEntries": 15,
-      "medianViews15": 68959,
+      "medianViews15": 68978,
       "uploads30d": 6,
       "uploads30dIsFloor": false,
-      "shortsInLast15": 1,
-      "daysSinceLastUpload": 1.6,
+      "shortsInLast15": 2,
+      "daysSinceLastUpload": 0.9,
       "latestVideos": [
+        {
+          "title": "Meet Beni, my new camera filming robot!🤖",
+          "videoId": "-JRHoNJtIHY",
+          "published": "2026-12-15T21:06:34Z",
+          "views": 21823,
+          "isShort": true,
+          "url": "https://www.youtube.com/shorts/-JRHoNJtIHY",
+          "ageDays": 0.93,
+          "viewsPerDay": null
+        },
         {
           "title": "The Most INSANE Valencia Marathon There Has EVER BEEN?!",
           "videoId": "ODIGKOWDhD8",
           "published": "2026-12-13T16:00:25Z",
-          "views": 90342,
+          "views": 106325,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=ODIGKOWDhD8",
-          "ageDays": 1.61,
-          "viewsPerDay": 56240,
+          "ageDays": 3.14,
+          "viewsPerDay": 33835,
           "viewsSincePrev": {
-            "gained": 52862,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 15983,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "The Hard Work For My Spring Marathon Is Already Well Underway!",
           "videoId": "2xSvnDaEJcc",
           "published": "2026-12-06T16:00:10Z",
-          "views": 32067,
+          "views": 32398,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=2xSvnDaEJcc",
-          "ageDays": 8.61,
-          "viewsPerDay": 3726,
+          "ageDays": 10.14,
+          "viewsPerDay": 3194,
           "viewsSincePrev": {
-            "gained": 307,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 331,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "The BEST Running Shoe Of The Year...NOT EVEN CLOSE!",
           "videoId": "xzF1FTnW_nU",
           "published": "2026-12-03T16:00:09Z",
-          "views": 90019,
+          "views": 92703,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=xzF1FTnW_nU",
-          "ageDays": 11.61,
-          "viewsPerDay": 7756,
+          "ageDays": 13.14,
+          "viewsPerDay": 7054,
           "viewsSincePrev": {
-            "gained": 2003,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 2684,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "First Workout In The Adidas Pro 5 Was Very Promising! (Could be a new top dog)",
           "videoId": "yILcPB5wIHw",
           "published": "2026-11-29T16:00:08Z",
-          "views": 40986,
+          "views": 41144,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=yILcPB5wIHw",
-          "ageDays": 15.61,
-          "viewsPerDay": 2626,
+          "ageDays": 17.14,
+          "viewsPerDay": 2400,
           "viewsSincePrev": {
-            "gained": 133,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
-          }
-        },
-        {
-          "title": "Aiming For The Podium In My Next Marathon... 148 Days To Make It Happen.",
-          "videoId": "wB-DmOIc2hM",
-          "published": "2026-11-22T16:00:30Z",
-          "views": 59349,
-          "isShort": false,
-          "url": "https://www.youtube.com/watch?v=wB-DmOIc2hM",
-          "ageDays": 22.61,
-          "viewsPerDay": 2625,
-          "viewsSincePrev": {
-            "gained": 111,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 158,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-15T06:33:34Z",
-      "feedStale": true,
-      "feedLastSuccess": "2026-12-15T06:33:34Z",
-      "feedError": "HTTP 503",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
+      "feedStale": false,
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 160000,
       "subscribersText": "160K subscribers",
       "subscribersSource": "https://www.youtube.com/@BenIsRunning/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
-      "stale": true,
-      "lastSuccess": "2026-12-15T06:33:34Z"
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "jeffpelletier",
@@ -740,101 +731,100 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNKMpnM_Yvf6E-Hhf9btYqA",
       "feedAuthor": "Jeff Pelletier",
       "feedEntries": 15,
-      "medianViews15": 74785,
+      "medianViews15": 81616,
       "uploads30d": 2,
       "uploads30dIsFloor": false,
       "shortsInLast15": 6,
-      "daysSinceLastUpload": 2.5,
+      "daysSinceLastUpload": 4.0,
       "latestVideos": [
         {
           "title": "Fastpacking One of America's Least Visited National Parks (North Cascades)",
           "videoId": "MMsWrH1hn8s",
           "published": "2026-12-12T19:01:44Z",
-          "views": 74785,
+          "views": 88037,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=MMsWrH1hn8s",
-          "ageDays": 2.48,
-          "viewsPerDay": 30150,
+          "ageDays": 4.02,
+          "viewsPerDay": 21919,
           "viewsSincePrev": {
-            "gained": 21521,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 13252,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "We Ran the Most Beautiful Marathon in the World (Jungfrau)",
           "videoId": "8uffvDP8jGQ",
           "published": "2026-11-17T18:16:33Z",
-          "views": 353146,
+          "views": 358223,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=8uffvDP8jGQ",
-          "ageDays": 27.51,
-          "viewsPerDay": 12836,
+          "ageDays": 29.05,
+          "viewsPerDay": 12332,
           "viewsSincePrev": {
-            "gained": 6033,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 5077,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "Running Hut-to-Hut on the Alta Via 1",
           "videoId": "2jafQBtOxFA",
           "published": "2026-10-26T19:53:20Z",
-          "views": 114100,
+          "views": 114572,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=2jafQBtOxFA",
-          "ageDays": 49.44,
-          "viewsPerDay": 2308,
+          "ageDays": 50.98,
+          "viewsPerDay": 2247,
           "viewsSincePrev": {
-            "gained": 403,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 472,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "Running Switzerland's Most Notorious Ridge (Hardergrat)",
           "videoId": "I2jvBcGSmVA",
           "published": "2026-10-12T02:46:42Z",
-          "views": 288016,
+          "views": 289125,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=I2jvBcGSmVA",
-          "ageDays": 64.16,
-          "viewsPerDay": 4489,
+          "ageDays": 65.69,
+          "viewsPerDay": 4401,
           "viewsSincePrev": {
-            "gained": 1298,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 1109,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "Running Hut-to-Hut Through the Swiss Alps",
           "videoId": "q_OiFrE04IU",
           "published": "2026-09-13T19:14:55Z",
-          "views": 156297,
+          "views": 156582,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=q_OiFrE04IU",
-          "ageDays": 92.47,
-          "viewsPerDay": 1690,
+          "ageDays": 94.01,
+          "viewsPerDay": 1666,
           "viewsSincePrev": {
-            "gained": 306,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 285,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-15T06:33:34Z",
-      "feedStale": true,
-      "feedLastSuccess": "2026-12-15T06:33:34Z",
-      "feedError": "HTTP 503",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
+      "feedStale": false,
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 176000,
       "subscribersText": "176K subscribers",
       "subscribersSource": "https://www.youtube.com/@JeffPelletier/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
-      "stale": true,
-      "lastSuccess": "2026-12-15T06:33:34Z"
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "run4adventure",
@@ -850,101 +840,95 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGMbTnk82pK0vmITB5LtiPw",
       "feedAuthor": "Run4Adventure",
       "feedEntries": 15,
-      "medianViews15": 9834,
+      "medianViews15": 9808,
       "uploads30d": 10,
       "uploads30dIsFloor": false,
       "shortsInLast15": 0,
-      "daysSinceLastUpload": 2.5,
+      "daysSinceLastUpload": 1.0,
       "latestVideos": [
+        {
+          "title": "70 Miles Later… Still Impressed or Disappointed? | Mount to Coast M1 Full Review | Run4Adventure",
+          "videoId": "zKf-ZN4LCVE",
+          "published": "2026-12-15T19:00:06Z",
+          "views": 6964,
+          "isShort": false,
+          "url": "https://www.youtube.com/watch?v=zKf-ZN4LCVE",
+          "ageDays": 1.02,
+          "viewsPerDay": 6843
+        },
         {
           "title": "VJ FURY First Run Review | Is This the ULTIMATE Winter Trail Running Shoe? | Run4Adventure",
           "videoId": "SnFRkX4xhdI",
           "published": "2026-12-12T19:00:32Z",
-          "views": 6209,
+          "views": 6700,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=SnFRkX4xhdI",
-          "ageDays": 2.48,
-          "viewsPerDay": 2502,
+          "ageDays": 4.02,
+          "viewsPerDay": 1668,
           "viewsSincePrev": {
-            "gained": 1056,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 491,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "BEST RUNNING SHOES OF 2026! | I've Tested 40+ Pairs... Here's My Winner! | Run4Adventure",
           "videoId": "TuHFxKqYBFA",
           "published": "2026-12-09T19:00:13Z",
-          "views": 11789,
+          "views": 12545,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=TuHFxKqYBFA",
-          "ageDays": 5.48,
-          "viewsPerDay": 2151,
+          "ageDays": 7.02,
+          "viewsPerDay": 1788,
           "viewsSincePrev": {
-            "gained": 423,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 756,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "RUN 4 ROB | The Cornish Running Community Comes Together for a Surprise Birthday Run | Run4Adventure",
           "videoId": "SNB04gmtvvw",
           "published": "2026-12-06T19:00:03Z",
-          "views": 5964,
+          "views": 6016,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=SNB04gmtvvw",
-          "ageDays": 8.48,
-          "viewsPerDay": 703,
+          "ageDays": 10.02,
+          "viewsPerDay": 601,
           "viewsSincePrev": {
-            "gained": 69,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 52,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "BEST Christmas Gifts for RUNNERS 2026 | Budget gifts under £120 | Run4Adventure",
           "videoId": "MPQGwaIhLsk",
           "published": "2026-12-02T20:20:59Z",
-          "views": 8499,
+          "views": 8636,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=MPQGwaIhLsk",
-          "ageDays": 12.43,
-          "viewsPerDay": 684,
+          "ageDays": 13.96,
+          "viewsPerDay": 619,
           "viewsSincePrev": {
-            "gained": 99,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
-          }
-        },
-        {
-          "title": "COROS VERTIX 4 Unboxing & First Look | Worth the Upgrade? | Run4Adventure",
-          "videoId": "0rJ25Ebwczc",
-          "published": "2026-11-30T19:00:36Z",
-          "views": 13554,
-          "isShort": false,
-          "url": "https://www.youtube.com/watch?v=0rJ25Ebwczc",
-          "ageDays": 14.48,
-          "viewsPerDay": 936,
-          "viewsSincePrev": {
-            "gained": 195,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 137,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-15T06:33:34Z",
-      "feedStale": true,
-      "feedLastSuccess": "2026-12-15T06:33:34Z",
-      "feedError": "HTTP 503",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
+      "feedStale": false,
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 70700,
       "subscribersText": "70.7K subscribers",
       "subscribersSource": "https://www.youtube.com/@Run4Adventure/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
-      "stale": true,
-      "lastSuccess": "2026-12-15T06:33:34Z"
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "noahanderson14",
@@ -957,101 +941,95 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3B5F11oEtOwI-jXpwT0kHg",
       "feedAuthor": "Noah Anderson",
       "feedEntries": 15,
-      "medianViews15": 19671,
+      "medianViews15": 14157,
       "uploads30d": 15,
       "uploads30dIsFloor": true,
       "shortsInLast15": 7,
-      "daysSinceLastUpload": 2.3,
+      "daysSinceLastUpload": 1.1,
       "latestVideos": [
+        {
+          "title": "I Accidentally Hiked My Longest Day Yet",
+          "videoId": "zI4BJMNfsIw",
+          "published": "2026-12-15T16:32:18Z",
+          "views": 4852,
+          "isShort": false,
+          "url": "https://www.youtube.com/watch?v=zI4BJMNfsIw",
+          "ageDays": 1.12,
+          "viewsPerDay": 4331
+        },
         {
           "title": "2 BIG Goals I'm Chasing Before 2027",
           "videoId": "DOIWfa3TCkc",
           "published": "2026-12-12T23:10:00Z",
-          "views": 110867,
+          "views": 121218,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/DOIWfa3TCkc",
-          "ageDays": 2.31,
-          "viewsPerDay": 48035,
+          "ageDays": 3.84,
+          "viewsPerDay": 31533,
           "viewsSincePrev": {
-            "gained": 16136,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 10351,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "What a week of hiking Portugal looks like",
           "videoId": "8SOgGHSdk3w",
           "published": "2026-12-10T21:40:04Z",
-          "views": 7487,
+          "views": 8002,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=8SOgGHSdk3w",
-          "ageDays": 4.37,
-          "viewsPerDay": 1713,
+          "ageDays": 5.91,
+          "viewsPerDay": 1355,
           "viewsSincePrev": {
-            "gained": 646,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 515,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "I Tried Fixing My Attention Span in One Day",
           "videoId": "SMURLw71DPI",
           "published": "2026-12-09T14:45:16Z",
-          "views": 82219,
+          "views": 87877,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/SMURLw71DPI",
-          "ageDays": 5.66,
-          "viewsPerDay": 14530,
+          "ageDays": 7.19,
+          "viewsPerDay": 12214,
           "viewsSincePrev": {
-            "gained": 5603,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 5658,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "Six days into walking across Portugal",
           "videoId": "0On2x43pu_k",
           "published": "2026-12-08T18:45:00Z",
-          "views": 6305,
+          "views": 6428,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=0On2x43pu_k",
-          "ageDays": 6.49,
-          "viewsPerDay": 971,
+          "ageDays": 8.03,
+          "viewsPerDay": 801,
           "viewsSincePrev": {
-            "gained": 198,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
-          }
-        },
-        {
-          "title": "hiking along the untamed coast of Portugal | Day 5",
-          "videoId": "h2fs9fjmGaU",
-          "published": "2026-12-04T18:50:18Z",
-          "views": 7807,
-          "isShort": false,
-          "url": "https://www.youtube.com/watch?v=h2fs9fjmGaU",
-          "ageDays": 10.49,
-          "viewsPerDay": 744,
-          "viewsSincePrev": {
-            "gained": 74,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 123,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-15T06:33:34Z",
-      "feedStale": true,
-      "feedLastSuccess": "2026-12-15T06:33:34Z",
-      "feedError": "HTTP 503",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
+      "feedStale": false,
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 563000,
       "subscribersText": "563K subscribers",
       "subscribersSource": "https://www.youtube.com/@noahanderson14/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
-      "stale": true,
-      "lastSuccess": "2026-12-15T06:33:34Z"
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "crownmyrun",
@@ -1066,55 +1044,65 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV9Gjy-Ec1cWMaR_J0KSFXg",
       "feedAuthor": "Crown my Run",
       "feedEntries": 15,
-      "medianViews15": 12707,
-      "uploads30d": 4,
+      "medianViews15": 12710,
+      "uploads30d": 5,
       "uploads30dIsFloor": false,
       "shortsInLast15": 1,
-      "daysSinceLastUpload": 6.4,
+      "daysSinceLastUpload": 0.4,
       "latestVideos": [
+        {
+          "title": "The WORST Thing I've EVER Heard at Parkrun?!",
+          "videoId": "JN3fqNMXzCk",
+          "published": "2026-12-16T09:13:30Z",
+          "views": 4406,
+          "isShort": false,
+          "url": "https://www.youtube.com/watch?v=JN3fqNMXzCk",
+          "ageDays": 0.43,
+          "viewsPerDay": null
+        },
         {
           "title": "I Nearly PASSED OUT Trying to Win Nike Alphafly 4s!",
           "videoId": "bDmiVhZRpys",
           "published": "2026-12-09T19:32:29Z",
-          "views": 12086,
+          "views": 12196,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=bDmiVhZRpys",
-          "ageDays": 6.36,
-          "viewsPerDay": 1899,
+          "ageDays": 7.0,
+          "viewsPerDay": 1743,
           "viewsSincePrev": {
-            "gained": 292,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 110,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "Can I Beat 2 PRO Athletes?!",
           "videoId": "pcaiHnB6_rs",
           "published": "2026-11-25T21:11:07Z",
-          "views": 10701,
+          "views": 10709,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=pcaiHnB6_rs",
-          "ageDays": 20.3,
-          "viewsPerDay": 527,
+          "ageDays": 20.93,
+          "viewsPerDay": 512,
           "viewsSincePrev": {
-            "gained": 26,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 8,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "My BROTHER tried to MURDER me... (AGONY)",
           "videoId": "6tP-aMNkIjM",
           "published": "2026-11-17T20:24:23Z",
-          "views": 15671,
+          "views": 15690,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=6tP-aMNkIjM",
-          "ageDays": 28.33,
-          "viewsPerDay": 553,
+          "ageDays": 28.96,
+          "viewsPerDay": 542,
           "viewsSincePrev": {
-            "gained": 15,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 19,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
@@ -1124,42 +1112,27 @@
           "views": 2463,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/i2bkMAAkStM",
-          "ageDays": 29.27,
-          "viewsPerDay": 84,
+          "ageDays": 29.9,
+          "viewsPerDay": 82,
           "viewsSincePrev": {
             "gained": 0,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
-          }
-        },
-        {
-          "title": "I FINALLY Tried Running Fast Again... Will I REGRET It?!",
-          "videoId": "NkOlEkoNaNA",
-          "published": "2026-11-09T19:44:15Z",
-          "views": 16014,
-          "isShort": false,
-          "url": "https://www.youtube.com/watch?v=NkOlEkoNaNA",
-          "ageDays": 36.36,
-          "viewsPerDay": 440,
-          "viewsSincePrev": {
-            "gained": 8,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-16T04:17:18Z",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
       "feedStale": false,
-      "feedLastSuccess": "2026-12-16T04:17:18Z",
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 14800,
       "subscribersText": "14.8K subscribers",
       "subscribersSource": "https://www.youtube.com/@CrownMyRun/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z"
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "allie-ostrander",
@@ -1172,101 +1145,90 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCn5hg2riwFTCNif80JbaA8A",
       "feedAuthor": "Allie Ostrander",
       "feedEntries": 15,
-      "medianViews15": 123107,
+      "medianViews15": 120417,
       "uploads30d": 15,
       "uploads30dIsFloor": true,
-      "shortsInLast15": 11,
-      "daysSinceLastUpload": 1.3,
+      "shortsInLast15": 10,
+      "daysSinceLastUpload": 0.8,
       "latestVideos": [
+        {
+          "title": "Moment=immortalized 🙌😅",
+          "videoId": "vFmxxaI5luI",
+          "published": "2026-12-16T00:08:26Z",
+          "views": 55873,
+          "isShort": true,
+          "url": "https://www.youtube.com/shorts/vFmxxaI5luI",
+          "ageDays": 0.8,
+          "viewsPerDay": null
+        },
+        {
+          "title": "How I Ran 2:24 in My First Marathon (not what you would expect...)",
+          "videoId": "j4wOb_4jHQk",
+          "published": "2026-12-15T19:00:23Z",
+          "views": 103411,
+          "isShort": false,
+          "url": "https://www.youtube.com/watch?v=j4wOb_4jHQk",
+          "ageDays": 1.02,
+          "viewsPerDay": 101636
+        },
         {
           "title": "My marathon debut was not what I expected 🤔",
           "videoId": "TwgR9cLjzTI",
           "published": "2026-12-13T22:31:22Z",
-          "views": 640579,
+          "views": 897763,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/TwgR9cLjzTI",
-          "ageDays": 1.33,
-          "viewsPerDay": 479884,
+          "ageDays": 2.87,
+          "viewsPerDay": 312706,
           "viewsSincePrev": {
-            "gained": 627587,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 257184,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "marathon aftermath 🫠",
           "videoId": "arbxY-RcwAk",
           "published": "2026-12-12T21:46:15Z",
-          "views": 927847,
+          "views": 1210530,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/arbxY-RcwAk",
-          "ageDays": 2.37,
-          "viewsPerDay": 392127,
+          "ageDays": 3.9,
+          "viewsPerDay": 310211,
           "viewsSincePrev": {
-            "gained": 212525,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 282683,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "The Race of My Life | My Marathon Debut",
           "videoId": "ttAYaFTJIDI",
           "published": "2026-12-09T19:00:17Z",
-          "views": 310214,
+          "views": 322412,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=ttAYaFTJIDI",
-          "ageDays": 5.48,
-          "viewsPerDay": 56593,
+          "ageDays": 7.02,
+          "viewsPerDay": 45944,
           "viewsSincePrev": {
-            "gained": 20721,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
-          }
-        },
-        {
-          "title": "POV: hyping myself up to race my first marathon",
-          "videoId": "4yKP71jRNaI",
-          "published": "2026-12-04T23:08:45Z",
-          "views": 46806,
-          "isShort": true,
-          "url": "https://www.youtube.com/shorts/4yKP71jRNaI",
-          "ageDays": 10.31,
-          "viewsPerDay": 4540,
-          "viewsSincePrev": {
-            "gained": 5218,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
-          }
-        },
-        {
-          "title": "Everything Has Led to This | My First Marathon",
-          "videoId": "e_ANAgAcJ3Y",
-          "published": "2026-12-03T19:00:14Z",
-          "views": 150683,
-          "isShort": false,
-          "url": "https://www.youtube.com/watch?v=e_ANAgAcJ3Y",
-          "ageDays": 11.48,
-          "viewsPerDay": 13124,
-          "viewsSincePrev": {
-            "gained": 698,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 12198,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-15T06:33:34Z",
-      "feedStale": true,
-      "feedLastSuccess": "2026-12-15T06:33:34Z",
-      "feedError": "HTTP 503",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
+      "feedStale": false,
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 146000,
       "subscribersText": "146K subscribers",
       "subscribersSource": "https://www.youtube.com/@allie_ostrander/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
-      "stale": true,
-      "lastSuccess": "2026-12-15T06:33:34Z"
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "hannahtrenches",
@@ -1281,96 +1243,90 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMbAwEnxe3yIJq06H8Ft5rg",
       "feedAuthor": "Hannah Trenches",
       "feedEntries": 15,
-      "medianViews15": 26005,
+      "medianViews15": 26104,
       "uploads30d": 14,
       "uploads30dIsFloor": false,
-      "shortsInLast15": 12,
-      "daysSinceLastUpload": 0.5,
+      "shortsInLast15": 13,
+      "daysSinceLastUpload": 0.2,
       "latestVideos": [
+        {
+          "title": "FAILING IS EMBARRASSING AND NEITHER IS TRYING AGAIN!!!",
+          "videoId": "5FtI0tw_HYk",
+          "published": "2026-12-16T14:52:13Z",
+          "views": 3968,
+          "isShort": true,
+          "url": "https://www.youtube.com/shorts/5FtI0tw_HYk",
+          "ageDays": 0.19,
+          "viewsPerDay": null
+        },
+        {
+          "title": "Live laugh love a FREEZING training block 🥶🥶🥶",
+          "videoId": "LKqYtjMop7o",
+          "published": "2026-12-15T16:16:14Z",
+          "views": 7459,
+          "isShort": true,
+          "url": "https://www.youtube.com/shorts/LKqYtjMop7o",
+          "ageDays": 1.13,
+          "viewsPerDay": 6592
+        },
         {
           "title": "I’M GOING SOLO!!!🙂‍↕️🙂‍↕️ #careerpivot",
           "videoId": "kdyDmxyMrsg",
           "published": "2026-12-14T17:25:00Z",
-          "views": 12904,
+          "views": 20066,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/kdyDmxyMrsg",
-          "ageDays": 0.55,
-          "viewsPerDay": null
+          "ageDays": 2.08,
+          "viewsPerDay": 9630,
+          "viewsSincePrev": {
+            "gained": 7162,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
+          }
         },
         {
           "title": "Feeling happy where my feet are ☺️🫶🏻🫂⭐️🎄",
           "videoId": "AtovCeopQCA",
           "published": "2026-12-11T17:18:59Z",
-          "views": 11933,
+          "views": 12987,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/AtovCeopQCA",
-          "ageDays": 3.55,
-          "viewsPerDay": 3360,
+          "ageDays": 5.09,
+          "viewsPerDay": 2553,
           "viewsSincePrev": {
-            "gained": 1094,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 1054,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "9 friends £50 and a dream !!! 🧑🏻‍🎄🎄🎁#budgetchristmas",
           "videoId": "y06i0Zadu90",
           "published": "2026-12-07T17:18:01Z",
-          "views": 111301,
+          "views": 112806,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/y06i0Zadu90",
-          "ageDays": 7.55,
-          "viewsPerDay": 14737,
+          "ageDays": 9.09,
+          "viewsPerDay": 12412,
           "viewsSincePrev": {
-            "gained": 5195,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
-          }
-        },
-        {
-          "title": "Restarting My Life at 26 (and it went horribly wrong) | weekly vlog... I fell down an escalator lol",
-          "videoId": "okYLYwPzDY4",
-          "published": "2026-12-06T18:09:52Z",
-          "views": 10314,
-          "isShort": false,
-          "url": "https://www.youtube.com/watch?v=okYLYwPzDY4",
-          "ageDays": 8.52,
-          "viewsPerDay": 1211,
-          "viewsSincePrev": {
-            "gained": 237,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
-          }
-        },
-        {
-          "title": "I’m running the London marathon … again!!",
-          "videoId": "K6IkuuSvEco",
-          "published": "2026-12-06T17:51:01Z",
-          "views": 51015,
-          "isShort": true,
-          "url": "https://www.youtube.com/shorts/K6IkuuSvEco",
-          "ageDays": 8.53,
-          "viewsPerDay": 5981,
-          "viewsSincePrev": {
-            "gained": 876,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 1505,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-15T06:33:34Z",
-      "feedStale": true,
-      "feedLastSuccess": "2026-12-15T06:33:34Z",
-      "feedError": "HTTP 503",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
+      "feedStale": false,
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 29500,
       "subscribersText": "29.5K subscribers",
-      "subscribersSource": "https://www.youtube.com/@hannahtrenches (channel page header)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersSource": "https://www.youtube.com/@hannahtrenches/about (aboutChannelViewModel)",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
-      "stale": true,
-      "lastSuccess": "2026-12-15T06:33:34Z"
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "jamesdunne",
@@ -1383,101 +1339,100 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEBjuHm_Z6hz8Q6C_dm8bSg",
       "feedAuthor": "James Dunne",
       "feedEntries": 15,
-      "medianViews15": 309644,
+      "medianViews15": 309774,
       "uploads30d": 0,
       "uploads30dIsFloor": false,
       "shortsInLast15": 0,
-      "daysSinceLastUpload": 114.0,
+      "daysSinceLastUpload": 115.6,
       "latestVideos": [
         {
           "title": "How PRO Runners Run SLOW with Perfect Running Form",
           "videoId": "ie6gjXJU5Yw",
           "published": "2026-08-23T05:33:43Z",
-          "views": 186046,
+          "views": 186212,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=ie6gjXJU5Yw",
-          "ageDays": 114.04,
-          "viewsPerDay": 1631,
+          "ageDays": 115.58,
+          "viewsPerDay": 1611,
           "viewsSincePrev": {
-            "gained": 117,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 166,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "Warning Signs Your Glutes Aren't Working When You Run",
           "videoId": "nftFr3FHUTQ",
           "published": "2026-08-17T08:05:46Z",
-          "views": 52318,
+          "views": 52360,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=nftFr3FHUTQ",
-          "ageDays": 119.94,
-          "viewsPerDay": 436,
+          "ageDays": 121.47,
+          "viewsPerDay": 431,
           "viewsSincePrev": {
-            "gained": 35,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 42,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "Just How Good Was PRIME Eliud Kipchoge?",
           "videoId": "w0U6mTUcCJk",
           "published": "2026-01-28T11:50:56Z",
-          "views": 102396,
+          "views": 102500,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=w0U6mTUcCJk",
-          "ageDays": 320.78,
-          "viewsPerDay": 319,
+          "ageDays": 322.32,
+          "viewsPerDay": 318,
           "viewsSincePrev": {
-            "gained": 81,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 104,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "Why This Marathon World Record Shouldn’t Have Been Possible",
           "videoId": "DXfbg8QspwM",
           "published": "2026-01-15T14:29:12Z",
-          "views": 27874,
+          "views": 27886,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=DXfbg8QspwM",
-          "ageDays": 333.67,
-          "viewsPerDay": 84,
+          "ageDays": 335.21,
+          "viewsPerDay": 83,
           "viewsSincePrev": {
-            "gained": 11,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 12,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "How PRO runners run SLOW with amazing technique",
           "videoId": "yLz5Hjtpd1w",
           "published": "2024-07-23T09:11:40Z",
-          "views": 629163,
+          "views": 629576,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=yLz5Hjtpd1w",
-          "ageDays": 874.89,
-          "viewsPerDay": 719,
+          "ageDays": 876.43,
+          "viewsPerDay": 718,
           "viewsSincePrev": {
-            "gained": 361,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 413,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-15T06:33:34Z",
-      "feedStale": true,
-      "feedLastSuccess": "2026-12-15T06:33:34Z",
-      "feedError": "HTTP 503",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
+      "feedStale": false,
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 311000,
       "subscribersText": "311K subscribers",
-      "subscribersSource": "https://www.youtube.com/@JamesDunne (channel page header)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersSource": "https://www.youtube.com/@JamesDunne/about (aboutChannelViewModel)",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
-      "stale": true,
-      "lastSuccess": "2026-12-15T06:33:34Z"
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "runbetterwithash",
@@ -1490,96 +1445,95 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB2zycIY_qMKZjlE98zO4gg",
       "feedAuthor": "Run Better with Ash",
       "feedEntries": 15,
-      "medianViews15": 3404,
+      "medianViews15": 3365,
       "uploads30d": 15,
       "uploads30dIsFloor": true,
       "shortsInLast15": 0,
-      "daysSinceLastUpload": 0.3,
+      "daysSinceLastUpload": 0.8,
       "latestVideos": [
+        {
+          "title": "Run Stronger & Stand Taller: 9-Min Runner's Upper Body",
+          "videoId": "BpPEQ_dqse4",
+          "published": "2026-12-16T00:15:39Z",
+          "views": 1116,
+          "isShort": false,
+          "url": "https://www.youtube.com/watch?v=BpPEQ_dqse4",
+          "ageDays": 0.8,
+          "viewsPerDay": null
+        },
         {
           "title": "The 15-Minute Daily Stretch Every Runner Needs",
           "videoId": "kG4OGf417TE",
           "published": "2026-12-15T00:15:38Z",
-          "views": 450,
+          "views": 2365,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=kG4OGf417TE",
-          "ageDays": 0.26,
-          "viewsPerDay": null
+          "ageDays": 1.8,
+          "viewsPerDay": 1315,
+          "viewsSincePrev": {
+            "gained": 1915,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
+          }
         },
         {
           "title": "Bulletproof Your Legs: 28-Min Strength Routine for Runners",
           "videoId": "qPzql3A5ZeQ",
           "published": "2026-12-14T00:15:36Z",
-          "views": 1797,
+          "views": 2326,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=qPzql3A5ZeQ",
-          "ageDays": 1.26,
-          "viewsPerDay": 1423,
+          "ageDays": 2.8,
+          "viewsPerDay": 831,
           "viewsSincePrev": {
-            "gained": 1790,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 529,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "The 16-Minute Rest Day Reset Every Runner Needs",
           "videoId": "UcylEjZrPvU",
           "published": "2026-12-13T00:15:37Z",
-          "views": 2576,
+          "views": 2954,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=UcylEjZrPvU",
-          "ageDays": 2.26,
-          "viewsPerDay": 1139,
+          "ageDays": 3.8,
+          "viewsPerDay": 778,
           "viewsSincePrev": {
-            "gained": 696,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 378,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         },
         {
           "title": "Speed Up Recovery Fast: 10-Minute Post-Run Stretch",
           "videoId": "dgmEf6MSHQc",
           "published": "2026-12-12T00:15:32Z",
-          "views": 3916,
+          "views": 4691,
           "isShort": false,
           "url": "https://www.youtube.com/watch?v=dgmEf6MSHQc",
-          "ageDays": 3.26,
-          "viewsPerDay": 1200,
+          "ageDays": 4.8,
+          "viewsPerDay": 978,
           "viewsSincePrev": {
-            "gained": 797,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
-          }
-        },
-        {
-          "title": "8 MIN Foot & Ankle Strengthening for Runners",
-          "videoId": "hRcS532qMAI",
-          "published": "2026-12-11T00:15:39Z",
-          "views": 2834,
-          "isShort": false,
-          "url": "https://www.youtube.com/watch?v=hRcS532qMAI",
-          "ageDays": 4.26,
-          "viewsPerDay": 665,
-          "viewsSincePrev": {
-            "gained": 326,
-            "hours": 29.7,
-            "prevCapturedAt": "2026-12-14T00:49:40Z"
+            "gained": 775,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-15T06:33:34Z",
-      "feedStale": true,
-      "feedLastSuccess": "2026-12-15T06:33:34Z",
-      "feedError": "HTTP 503",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
+      "feedStale": false,
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 195000,
       "subscribersText": "195K subscribers",
       "subscribersSource": "https://www.youtube.com/@RunBetterwithAsh/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
-      "stale": true,
-      "lastSuccess": "2026-12-15T06:33:34Z"
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "andirenay",
@@ -1594,76 +1548,90 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuchAnfKNzuKQ0T6pBQqurQ",
       "feedAuthor": "Andi Renay",
       "feedEntries": 15,
-      "medianViews15": 9414,
+      "medianViews15": 9796,
       "uploads30d": 15,
       "uploads30dIsFloor": true,
       "shortsInLast15": 15,
-      "daysSinceLastUpload": 0.2,
+      "daysSinceLastUpload": 0.7,
       "latestVideos": [
+        {
+          "title": "#runner #run #trend  #running #workout #track #athlete #relationship #boyfriend #funny",
+          "videoId": "7ri45zaQW00",
+          "published": "2026-12-16T02:16:28Z",
+          "views": 4623,
+          "isShort": true,
+          "url": "https://www.youtube.com/shorts/7ri45zaQW00",
+          "ageDays": 0.71,
+          "viewsPerDay": null
+        },
+        {
+          "title": "#runner #running #run #gym #track #dance #trend #funny #relatable #jokes #workout #fitness #comedy",
+          "videoId": "nxIz5YJAtFI",
+          "published": "2026-12-15T18:07:39Z",
+          "views": 6416,
+          "isShort": true,
+          "url": "https://www.youtube.com/shorts/nxIz5YJAtFI",
+          "ageDays": 1.05,
+          "viewsPerDay": 6087
+        },
         {
           "title": "#runner #running #workout #track #funny #comedy #relatable #run #gym #lift",
           "videoId": "HRgCq826vWg",
           "published": "2026-12-15T02:25:36Z",
-          "views": 2588,
+          "views": 11608,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/HRgCq826vWg",
-          "ageDays": 0.17,
-          "viewsPerDay": null
+          "ageDays": 1.71,
+          "viewsPerDay": 6795,
+          "viewsSincePrev": {
+            "gained": 9020,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
+          }
         },
         {
           "title": "#relatable #workout #runner #running #fitness #funny #jokes #comedy #track #runwithme",
           "videoId": "yheNOdK4qdM",
           "published": "2026-12-14T23:18:20Z",
-          "views": 3340,
+          "views": 6138,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/yheNOdK4qdM",
-          "ageDays": 0.3,
-          "viewsPerDay": null
+          "ageDays": 1.84,
+          "viewsPerDay": 3339,
+          "viewsSincePrev": {
+            "gained": 2798,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
+          }
         },
         {
           "title": "#runner #running #relatable #funny #dance #trend #fitness #workout #track #comedy #crosscountry",
           "videoId": "aBU6qo-Ey-g",
           "published": "2026-12-14T20:04:26Z",
-          "views": 7805,
+          "views": 14572,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/aBU6qo-Ey-g",
-          "ageDays": 0.44,
-          "viewsPerDay": null
-        },
-        {
-          "title": "#runner #running #sister #dance #trend #funny #relatable #jokes #workout #fitness #comedy",
-          "videoId": "r8m1QzjIHqk",
-          "published": "2026-12-14T04:12:17Z",
-          "views": 6690,
-          "isShort": true,
-          "url": "https://www.youtube.com/shorts/r8m1QzjIHqk",
-          "ageDays": 1.1,
-          "viewsPerDay": 6092
-        },
-        {
-          "title": "#runner #running #fitness #workout #run #jokes #funny #comedy #track #crosscountry #gym #trend",
-          "videoId": "oI_WiaetH4o",
-          "published": "2026-12-14T03:29:24Z",
-          "views": 3234,
-          "isShort": true,
-          "url": "https://www.youtube.com/shorts/oI_WiaetH4o",
-          "ageDays": 1.13,
-          "viewsPerDay": 2867
+          "ageDays": 1.97,
+          "viewsPerDay": 7386,
+          "viewsSincePrev": {
+            "gained": 6767,
+            "hours": 36.9,
+            "prevCapturedAt": "2026-12-15T06:33:34Z"
+          }
         }
       ],
-      "feedCapturedAt": "2026-12-15T06:33:34Z",
-      "feedStale": true,
-      "feedLastSuccess": "2026-12-15T06:33:34Z",
-      "feedError": "HTTP 503",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
+      "feedStale": false,
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 137000,
       "subscribersText": "137K subscribers",
       "subscribersSource": "https://www.youtube.com/@andirenay/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
-      "stale": true,
-      "lastSuccess": "2026-12-15T06:33:34Z"
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z"
     },
     {
       "id": "thefashionjogger",
@@ -1678,100 +1646,95 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6khvHxqs_5VySwJ6amtG8Q",
       "feedAuthor": "The Fashion Jogger",
       "feedEntries": 15,
-      "medianViews15": 54835,
+      "medianViews15": 59041,
       "uploads30d": 15,
       "uploads30dIsFloor": true,
       "shortsInLast15": 15,
-      "daysSinceLastUpload": 2.4,
+      "daysSinceLastUpload": 0.1,
       "latestVideos": [
+        {
+          "title": "2027 I’m coming back 💪🔥 #motivation #2027 #running",
+          "videoId": "UPG1h7RA_RE",
+          "published": "2026-12-16T16:57:55Z",
+          "views": 2019,
+          "isShort": true,
+          "url": "https://www.youtube.com/shorts/UPG1h7RA_RE",
+          "ageDays": 0.1,
+          "viewsPerDay": null
+        },
         {
           "title": "DON’T BELIEVE IN FAILURE 💪 #running #motivation #life",
           "videoId": "A5FdGMXx9xs",
           "published": "2026-12-13T17:46:37Z",
-          "views": 6039,
+          "views": 6642,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/A5FdGMXx9xs",
-          "ageDays": 2.44,
-          "viewsPerDay": 2477,
+          "ageDays": 3.07,
+          "viewsPerDay": 2164,
           "viewsSincePrev": {
-            "gained": 827,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 603,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "CHRISTMAS TRANSFORMATION 😂🎄🎅🏻 # #running #christmas #hairstyle",
           "videoId": "OoRsJTfI07Q",
           "published": "2026-12-12T17:53:21Z",
-          "views": 290717,
+          "views": 295221,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/OoRsJTfI07Q",
-          "ageDays": 3.43,
-          "viewsPerDay": 84676,
+          "ageDays": 4.06,
+          "viewsPerDay": 72643,
           "viewsSincePrev": {
-            "gained": 16494,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 4504,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "WINTER RUNS HIT DIFFERENT ❄️💙 #running #winter #motivation",
           "videoId": "vPvYZZ_WKq8",
           "published": "2026-12-11T17:08:58Z",
-          "views": 54835,
+          "views": 59041,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/vPvYZZ_WKq8",
-          "ageDays": 4.46,
-          "viewsPerDay": 12283,
+          "ageDays": 5.09,
+          "viewsPerDay": 11588,
           "viewsSincePrev": {
-            "gained": 10275,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 4206,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         },
         {
           "title": "2027 is coming 💪 DO IT NOW 🖤 #2027 #running #motivation",
           "videoId": "08DmpJ1WcEk",
           "published": "2026-12-09T17:16:22Z",
-          "views": 41371,
+          "views": 41971,
           "isShort": true,
           "url": "https://www.youtube.com/shorts/08DmpJ1WcEk",
-          "ageDays": 6.46,
-          "viewsPerDay": 6405,
+          "ageDays": 7.09,
+          "viewsPerDay": 5920,
           "viewsSincePrev": {
-            "gained": 940,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
-          }
-        },
-        {
-          "title": "HE IS TOO FAST 😂🐴💨 #running #funny #fast",
-          "videoId": "HPB908-1FX0",
-          "published": "2026-12-06T18:20:19Z",
-          "views": 77044,
-          "isShort": true,
-          "url": "https://www.youtube.com/shorts/HPB908-1FX0",
-          "ageDays": 9.41,
-          "viewsPerDay": 8183,
-          "viewsSincePrev": {
-            "gained": 646,
-            "hours": 21.7,
-            "prevCapturedAt": "2026-12-15T06:33:34Z"
+            "gained": 600,
+            "hours": 15.1,
+            "prevCapturedAt": "2026-12-16T04:17:18Z"
           }
         }
       ],
-      "feedCapturedAt": "2026-12-16T04:17:18Z",
+      "feedCapturedAt": "2026-12-16T19:25:32Z",
       "feedStale": false,
-      "feedLastSuccess": "2026-12-16T04:17:18Z",
+      "feedLastSuccess": "2026-12-16T19:25:32Z",
       "subscribers": 1620000,
       "subscribersText": "1.62M subscribers",
       "subscribersSource": "https://www.youtube.com/@TheFashionJogger/about (aboutChannelViewModel)",
-      "subscribersCapturedAt": "2026-12-16T04:17:18Z",
+      "subscribersCapturedAt": "2026-12-16T19:25:32Z",
       "subscribersStale": false,
-      "subscribersLastSuccess": "2026-12-16T04:17:18Z",
+      "subscribersLastSuccess": "2026-12-16T19:25:32Z",
       "subscribersPrecision": "YouTube public abbreviated count (3 significant figures); the number is the abbreviation expanded, not an exact count",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z"
+      "lastSuccess": "2026-12-16T19:25:32Z"
     }
   ],
   "trends": [
@@ -1785,9 +1748,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Hyrox/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "community",
       "kind": "category",
@@ -1808,9 +1771,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/On_%28company%29/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "gear",
       "kind": "competitor",
@@ -1831,9 +1794,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Half_marathon/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "marathon",
       "kind": "category",
@@ -1854,9 +1817,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Marathon/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "marathon",
       "kind": "category",
@@ -1877,9 +1840,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Berlin_Marathon/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "marathon",
       "kind": "race",
@@ -1900,9 +1863,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Chicago_Marathon/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "marathon",
       "kind": "race",
@@ -1923,9 +1886,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/New_York_City_Marathon/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "marathon",
       "kind": "race",
@@ -1946,9 +1909,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Boston_Marathon/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "marathon",
       "kind": "race",
@@ -1969,9 +1932,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Trail_running/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "trail",
       "kind": "category",
@@ -1992,9 +1955,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Ultramarathon/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "trail",
       "kind": "category",
@@ -2015,9 +1978,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Couch_to_5K/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "beginner",
       "kind": "category",
@@ -2038,9 +2001,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/5K_run/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "beginner",
       "kind": "category",
@@ -2061,9 +2024,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Parkrun/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "community",
       "kind": "category",
@@ -2084,9 +2047,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Strava/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "community",
       "kind": "category",
@@ -2107,9 +2070,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Zone_2_training/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "recovery",
       "kind": "category",
@@ -2132,9 +2095,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Plantar_fasciitis/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "recovery",
       "kind": "health",
@@ -2155,9 +2118,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Shin_splints/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "recovery",
       "kind": "health",
@@ -2178,9 +2141,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Super_shoes/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "gear",
       "kind": "category",
@@ -2201,9 +2164,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Brooks_Sports/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "gear",
       "kind": "brand",
@@ -2224,9 +2187,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Hoka/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "gear",
       "kind": "competitor",
@@ -2247,9 +2210,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Saucony/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "gear",
       "kind": "competitor",
@@ -2270,9 +2233,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Asics/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "gear",
       "kind": "competitor",
@@ -2293,9 +2256,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/New_Balance/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "gear",
       "kind": "competitor",
@@ -2316,9 +2279,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Nike%2C_Inc./daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "gear",
       "kind": "competitor",
@@ -2339,9 +2302,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Adidas/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "gear",
       "kind": "competitor",
@@ -2362,9 +2325,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Turkey_trot/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "community",
       "kind": "category",
@@ -2385,9 +2348,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Indianapolis_Monumental_Marathon/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "marathon",
       "kind": "race",
@@ -2410,9 +2373,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Philadelphia_Marathon/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "marathon",
       "kind": "race",
@@ -2435,9 +2398,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/JFK_50_Mile/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "trail",
       "kind": "race",
@@ -2460,9 +2423,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Wikimedia Pageviews REST API",
       "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/California_International_Marathon/daily/20261013/20261215",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "wikimedia",
       "beat": "marathon",
       "kind": "race",
@@ -2476,151 +2439,151 @@
     {
       "id": "gt-trail-running-shoes",
       "topic": "Trail running shoes",
-      "signal_text": "US Google search interest for 'trail running shoes' summed to 161 over the 7 complete days to 15 Dec, down 5.3% on the previous 7 days (170). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 19 (provisional).",
+      "signal_text": "US Google search interest for 'trail running shoes' summed to 152 over the 7 complete days to 15 Dec, down 3.8% on the previous 7 days (158). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 17 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 161,
-      "change_pct": -5.3,
+      "value": 152,
+      "change_pct": -3.8,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=trail%20running%20shoes",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "trail",
       "kind": "category",
       "keyword": "trail running shoes",
-      "previousValue": 170,
+      "previousValue": 158,
       "partialToday": {
         "date": "2026-12-16",
-        "value": 19
+        "value": 17
       },
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 26], ["2026-11-19", 24], ["2026-11-20", 25], ["2026-11-21", 28], ["2026-11-22", 35], ["2026-11-23", 31], ["2026-11-24", 30], ["2026-11-25", 29], ["2026-11-26", 37], ["2026-11-27", 43], ["2026-11-28", 44], ["2026-11-29", 37], ["2026-11-30", 39], ["2026-12-01", 24], ["2026-12-02", 20], ["2026-12-03", 20], ["2026-12-04", 21], ["2026-12-05", 29], ["2026-12-06", 31], ["2026-12-07", 25], ["2026-12-08", 24], ["2026-12-09", 20], ["2026-12-10", 23], ["2026-12-11", 23], ["2026-12-12", 27], ["2026-12-13", 26], ["2026-12-14", 23], ["2026-12-15", 19]]
+      "series": [["2026-11-18", 23], ["2026-11-19", 22], ["2026-11-20", 24], ["2026-11-21", 29], ["2026-11-22", 32], ["2026-11-23", 29], ["2026-11-24", 27], ["2026-11-25", 27], ["2026-11-26", 35], ["2026-11-27", 40], ["2026-11-28", 41], ["2026-11-29", 36], ["2026-11-30", 37], ["2026-12-01", 22], ["2026-12-02", 19], ["2026-12-03", 19], ["2026-12-04", 19], ["2026-12-05", 27], ["2026-12-06", 29], ["2026-12-07", 23], ["2026-12-08", 22], ["2026-12-09", 19], ["2026-12-10", 21], ["2026-12-11", 21], ["2026-12-12", 25], ["2026-12-13", 24], ["2026-12-14", 22], ["2026-12-15", 20]]
     },
     {
       "id": "gt-run-club",
       "topic": "Run clubs",
-      "signal_text": "US Google search interest for 'run club' summed to 350 over the 7 complete days to 15 Dec, down 4.9% on the previous 7 days (368). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 44 (provisional).",
+      "signal_text": "US Google search interest for 'run club' summed to 350 over the 7 complete days to 15 Dec, down 5.9% on the previous 7 days (372). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 40 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
       "value": 350,
-      "change_pct": -4.9,
+      "change_pct": -5.9,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=run%20club",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "community",
       "kind": "category",
       "keyword": "run club",
-      "previousValue": 368,
+      "previousValue": 372,
       "partialToday": {
         "date": "2026-12-16",
-        "value": 44
+        "value": 40
       },
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 60], ["2026-11-19", 73], ["2026-11-20", 58], ["2026-11-21", 85], ["2026-11-22", 63], ["2026-11-23", 65], ["2026-11-24", 50], ["2026-11-25", 45], ["2026-11-26", 55], ["2026-11-27", 51], ["2026-11-28", 45], ["2026-11-29", 58], ["2026-11-30", 58], ["2026-12-01", 50], ["2026-12-02", 54], ["2026-12-03", 52], ["2026-12-04", 51], ["2026-12-05", 55], ["2026-12-06", 53], ["2026-12-07", 52], ["2026-12-08", 51], ["2026-12-09", 50], ["2026-12-10", 53], ["2026-12-11", 46], ["2026-12-12", 58], ["2026-12-13", 52], ["2026-12-14", 49], ["2026-12-15", 42]]
+      "series": [["2026-11-18", 61], ["2026-11-19", 76], ["2026-11-20", 57], ["2026-11-21", 84], ["2026-11-22", 63], ["2026-11-23", 64], ["2026-11-24", 50], ["2026-11-25", 46], ["2026-11-26", 54], ["2026-11-27", 49], ["2026-11-28", 45], ["2026-11-29", 58], ["2026-11-30", 60], ["2026-12-01", 49], ["2026-12-02", 55], ["2026-12-03", 52], ["2026-12-04", 48], ["2026-12-05", 57], ["2026-12-06", 55], ["2026-12-07", 53], ["2026-12-08", 52], ["2026-12-09", 51], ["2026-12-10", 50], ["2026-12-11", 47], ["2026-12-12", 52], ["2026-12-13", 53], ["2026-12-14", 51], ["2026-12-15", 46]]
     },
     {
       "id": "gt-couch-to-5k",
       "topic": "Couch to 5K",
-      "signal_text": "US Google search interest for 'couch to 5k' summed to 432 over the 7 complete days to 15 Dec, down 3.4% on the previous 7 days (447). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 38 (provisional).",
+      "signal_text": "US Google search interest for 'couch to 5k' summed to 423 over the 7 complete days to 15 Dec, down 2.5% on the previous 7 days (434). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 52 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 432,
-      "change_pct": -3.4,
+      "value": 423,
+      "change_pct": -2.5,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=couch%20to%205k",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "beginner",
       "kind": "category",
       "keyword": "couch to 5k",
-      "previousValue": 447,
+      "previousValue": 434,
       "partialToday": {
         "date": "2026-12-16",
-        "value": 38
+        "value": 52
       },
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 38], ["2026-11-19", 51], ["2026-11-20", 97], ["2026-11-21", 88], ["2026-11-22", 85], ["2026-11-23", 74], ["2026-11-24", 69], ["2026-11-25", 81], ["2026-11-26", 71], ["2026-11-27", 75], ["2026-11-28", 100], ["2026-11-29", 88], ["2026-11-30", 61], ["2026-12-01", 57], ["2026-12-02", 52], ["2026-12-03", 70], ["2026-12-04", 59], ["2026-12-05", 66], ["2026-12-06", 67], ["2026-12-07", 65], ["2026-12-08", 68], ["2026-12-09", 69], ["2026-12-10", 60], ["2026-12-11", 56], ["2026-12-12", 65], ["2026-12-13", 65], ["2026-12-14", 60], ["2026-12-15", 57]]
+      "series": [["2026-11-18", 41], ["2026-11-19", 58], ["2026-11-20", 88], ["2026-11-21", 100], ["2026-11-22", 73], ["2026-11-23", 80], ["2026-11-24", 64], ["2026-11-25", 89], ["2026-11-26", 57], ["2026-11-27", 82], ["2026-11-28", 97], ["2026-11-29", 85], ["2026-11-30", 55], ["2026-12-01", 71], ["2026-12-02", 50], ["2026-12-03", 67], ["2026-12-04", 57], ["2026-12-05", 65], ["2026-12-06", 66], ["2026-12-07", 63], ["2026-12-08", 66], ["2026-12-09", 68], ["2026-12-10", 59], ["2026-12-11", 53], ["2026-12-12", 63], ["2026-12-13", 61], ["2026-12-14", 58], ["2026-12-15", 61]]
     },
     {
       "id": "gt-zone-2-running",
       "topic": "Zone 2 running",
-      "signal_text": "US Google search interest for 'zone 2 running' summed to 281 over the 7 complete days to 15 Dec, down 9.1% on the previous 7 days (309). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 31 (provisional).",
+      "signal_text": "US Google search interest for 'zone 2 running' summed to 324 over the 7 complete days to 15 Dec, down 8.0% on the previous 7 days (352). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 45 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 281,
-      "change_pct": -9.1,
+      "value": 324,
+      "change_pct": -8.0,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=zone%202%20running",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "recovery",
       "kind": "category",
       "keyword": "zone 2 running",
-      "previousValue": 309,
+      "previousValue": 352,
       "partialToday": {
         "date": "2026-12-16",
-        "value": 31
+        "value": 45
       },
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 0], ["2026-11-19", 0], ["2026-11-20", 78], ["2026-11-21", 0], ["2026-11-22", 72], ["2026-11-23", 0], ["2026-11-24", 0], ["2026-11-25", 0], ["2026-11-26", 0], ["2026-11-27", 0], ["2026-11-28", 0], ["2026-11-29", 0], ["2026-11-30", 0], ["2026-12-01", 0], ["2026-12-02", 45], ["2026-12-03", 44], ["2026-12-04", 49], ["2026-12-05", 45], ["2026-12-06", 32], ["2026-12-07", 49], ["2026-12-08", 45], ["2026-12-09", 43], ["2026-12-10", 41], ["2026-12-11", 36], ["2026-12-12", 37], ["2026-12-13", 41], ["2026-12-14", 43], ["2026-12-15", 40]]
+      "series": [["2026-11-18", 0], ["2026-11-19", 0], ["2026-11-20", 85], ["2026-11-21", 0], ["2026-11-22", 0], ["2026-11-23", 0], ["2026-11-24", 0], ["2026-11-25", 0], ["2026-11-26", 0], ["2026-11-27", 0], ["2026-11-28", 0], ["2026-11-29", 0], ["2026-11-30", 73], ["2026-12-01", 0], ["2026-12-02", 51], ["2026-12-03", 52], ["2026-12-04", 56], ["2026-12-05", 50], ["2026-12-06", 38], ["2026-12-07", 56], ["2026-12-08", 49], ["2026-12-09", 50], ["2026-12-10", 47], ["2026-12-11", 39], ["2026-12-12", 43], ["2026-12-13", 50], ["2026-12-14", 47], ["2026-12-15", 48]]
     },
     {
       "id": "gt-half-marathon-training",
       "topic": "Half marathon training",
-      "signal_text": "US Google search interest for 'half marathon training' summed to 294 over the 7 complete days to 15 Dec, down 7.5% on the previous 7 days (318). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 44 (provisional).",
+      "signal_text": "US Google search interest for 'half marathon training' summed to 332 over the 7 complete days to 15 Dec, down 4.9% on the previous 7 days (349). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 41 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 294,
-      "change_pct": -7.5,
+      "value": 332,
+      "change_pct": -4.9,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=half%20marathon%20training",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "marathon",
       "kind": "category",
       "keyword": "half marathon training",
-      "previousValue": 318,
+      "previousValue": 349,
       "partialToday": {
         "date": "2026-12-16",
-        "value": 44
+        "value": 41
       },
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 53], ["2026-11-19", 42], ["2026-11-20", 28], ["2026-11-21", 42], ["2026-11-22", 51], ["2026-11-23", 37], ["2026-11-24", 39], ["2026-11-25", 32], ["2026-11-26", 24], ["2026-11-27", 31], ["2026-11-28", 61], ["2026-11-29", 71], ["2026-11-30", 53], ["2026-12-01", 60], ["2026-12-02", 43], ["2026-12-03", 39], ["2026-12-04", 37], ["2026-12-05", 44], ["2026-12-06", 51], ["2026-12-07", 54], ["2026-12-08", 50], ["2026-12-09", 42], ["2026-12-10", 36], ["2026-12-11", 31], ["2026-12-12", 35], ["2026-12-13", 50], ["2026-12-14", 56], ["2026-12-15", 44]]
+      "series": [["2026-11-18", 59], ["2026-11-19", 49], ["2026-11-20", 33], ["2026-11-21", 48], ["2026-11-22", 47], ["2026-11-23", 40], ["2026-11-24", 40], ["2026-11-25", 33], ["2026-11-26", 24], ["2026-11-27", 44], ["2026-11-28", 62], ["2026-11-29", 61], ["2026-11-30", 48], ["2026-12-01", 71], ["2026-12-02", 46], ["2026-12-03", 43], ["2026-12-04", 40], ["2026-12-05", 48], ["2026-12-06", 57], ["2026-12-07", 59], ["2026-12-08", 56], ["2026-12-09", 45], ["2026-12-10", 41], ["2026-12-11", 35], ["2026-12-12", 39], ["2026-12-13", 55], ["2026-12-14", 63], ["2026-12-15", 54]]
     },
     {
       "id": "gt-nyc-marathon",
       "topic": "New York City Marathon",
-      "signal_text": "US Google search interest for 'nyc marathon' summed to 3 over the 7 complete days to 15 Dec, down 40.0% on the previous 7 days (5). Daily index 0-100, relative to the peak of its 3-month chart.",
+      "signal_text": "US Google search interest for 'nyc marathon' summed to 4 over the 7 complete days to 15 Dec, down 20.0% on the previous 7 days (5). Daily index 0-100, relative to the peak of its 3-month chart.",
       "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 3,
-      "change_pct": -40.0,
+      "value": 4,
+      "change_pct": -20.0,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=nyc%20marathon",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "marathon",
       "kind": "race",
@@ -2633,26 +2596,53 @@
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 2], ["2026-11-19", 1], ["2026-11-20", 1], ["2026-11-21", 1], ["2026-11-22", 1], ["2026-11-23", 1], ["2026-11-24", 1], ["2026-11-25", 1], ["2026-11-26", 1], ["2026-11-27", 1], ["2026-11-28", 0], ["2026-11-29", 0], ["2026-11-30", 1], ["2026-12-01", 1], ["2026-12-02", 0], ["2026-12-03", 1], ["2026-12-04", 0], ["2026-12-05", 1], ["2026-12-06", 1], ["2026-12-07", 1], ["2026-12-08", 1], ["2026-12-09", 1], ["2026-12-10", 0], ["2026-12-11", 0], ["2026-12-12", 1], ["2026-12-13", 1], ["2026-12-14", 0], ["2026-12-15", 0]]
+      "series": [["2026-11-18", 2], ["2026-11-19", 1], ["2026-11-20", 1], ["2026-11-21", 1], ["2026-11-22", 1], ["2026-11-23", 1], ["2026-11-24", 1], ["2026-11-25", 1], ["2026-11-26", 1], ["2026-11-27", 1], ["2026-11-28", 1], ["2026-11-29", 1], ["2026-11-30", 1], ["2026-12-01", 1], ["2026-12-02", 0], ["2026-12-03", 1], ["2026-12-04", 0], ["2026-12-05", 1], ["2026-12-06", 1], ["2026-12-07", 1], ["2026-12-08", 1], ["2026-12-09", 1], ["2026-12-10", 0], ["2026-12-11", 0], ["2026-12-12", 1], ["2026-12-13", 1], ["2026-12-14", 1], ["2026-12-15", 0]]
     },
     {
       "id": "gt-brooks-running",
       "topic": "Brooks Running (the brand)",
-      "signal_text": "US Google search interest for 'brooks running' summed to 240 over the 7 complete days to 15 Dec, down 1.2% on the previous 7 days (243). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 30 (provisional).",
+      "signal_text": "US Google search interest for 'brooks running' summed to 244 over the 7 complete days to 15 Dec, down 0.4% on the previous 7 days (245). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 26 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 240,
-      "change_pct": -1.2,
+      "value": 244,
+      "change_pct": -0.4,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=brooks%20running",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "gear",
       "kind": "brand",
       "keyword": "brooks running",
-      "previousValue": 243,
+      "previousValue": 245,
+      "partialToday": {
+        "date": "2026-12-16",
+        "value": 26
+      },
+      "caveats": [
+        "Index values are relative to the peak of this chart only; do not compare them with other charts."
+      ],
+      "series": [["2026-11-18", 32], ["2026-11-19", 37], ["2026-11-20", 37], ["2026-11-21", 40], ["2026-11-22", 47], ["2026-11-23", 40], ["2026-11-24", 39], ["2026-11-25", 38], ["2026-11-26", 50], ["2026-11-27", 100], ["2026-11-28", 66], ["2026-11-29", 67], ["2026-11-30", 63], ["2026-12-01", 53], ["2026-12-02", 35], ["2026-12-03", 32], ["2026-12-04", 31], ["2026-12-05", 37], ["2026-12-06", 42], ["2026-12-07", 35], ["2026-12-08", 33], ["2026-12-09", 33], ["2026-12-10", 32], ["2026-12-11", 31], ["2026-12-12", 41], ["2026-12-13", 40], ["2026-12-14", 35], ["2026-12-15", 32]]
+    },
+    {
+      "id": "gt-hoka",
+      "topic": "HOKA (competitor)",
+      "signal_text": "US Google search interest for 'hoka' summed to 252 over the 7 complete days to 15 Dec, down 1.6% on the previous 7 days (256). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 30 (provisional).",
+      "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
+      "value": 252,
+      "change_pct": -1.6,
+      "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
+      "source_name": "Google Trends (unofficial web endpoints, best effort)",
+      "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=hoka",
+      "captured": "2026-12-16T19:25:32Z",
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z",
+      "sourceKey": "google_trends",
+      "beat": "gear",
+      "kind": "competitor",
+      "keyword": "hoka",
+      "previousValue": 256,
       "partialToday": {
         "date": "2026-12-16",
         "value": 30
@@ -2660,34 +2650,7 @@
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 31], ["2026-11-19", 35], ["2026-11-20", 37], ["2026-11-21", 38], ["2026-11-22", 48], ["2026-11-23", 41], ["2026-11-24", 38], ["2026-11-25", 39], ["2026-11-26", 51], ["2026-11-27", 100], ["2026-11-28", 65], ["2026-11-29", 69], ["2026-11-30", 65], ["2026-12-01", 52], ["2026-12-02", 34], ["2026-12-03", 33], ["2026-12-04", 31], ["2026-12-05", 37], ["2026-12-06", 39], ["2026-12-07", 36], ["2026-12-08", 33], ["2026-12-09", 33], ["2026-12-10", 32], ["2026-12-11", 31], ["2026-12-12", 40], ["2026-12-13", 39], ["2026-12-14", 36], ["2026-12-15", 29]]
-    },
-    {
-      "id": "gt-hoka",
-      "topic": "HOKA (competitor)",
-      "signal_text": "US Google search interest for 'hoka' summed to 255 over the 7 complete days to 15 Dec, down 1.9% on the previous 7 days (260). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 33 (provisional).",
-      "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 255,
-      "change_pct": -1.9,
-      "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
-      "source_name": "Google Trends (unofficial web endpoints, best effort)",
-      "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=hoka",
-      "captured": "2026-12-16T04:17:18Z",
-      "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
-      "sourceKey": "google_trends",
-      "beat": "gear",
-      "kind": "competitor",
-      "keyword": "hoka",
-      "previousValue": 260,
-      "partialToday": {
-        "date": "2026-12-16",
-        "value": 33
-      },
-      "caveats": [
-        "Index values are relative to the peak of this chart only; do not compare them with other charts."
-      ],
-      "series": [["2026-11-18", 34], ["2026-11-19", 37], ["2026-11-20", 38], ["2026-11-21", 44], ["2026-11-22", 50], ["2026-11-23", 48], ["2026-11-24", 44], ["2026-11-25", 47], ["2026-11-26", 57], ["2026-11-27", 100], ["2026-11-28", 77], ["2026-11-29", 65], ["2026-11-30", 59], ["2026-12-01", 51], ["2026-12-02", 36], ["2026-12-03", 35], ["2026-12-04", 35], ["2026-12-05", 39], ["2026-12-06", 41], ["2026-12-07", 38], ["2026-12-08", 36], ["2026-12-09", 35], ["2026-12-10", 36], ["2026-12-11", 35], ["2026-12-12", 40], ["2026-12-13", 42], ["2026-12-14", 36], ["2026-12-15", 31]]
+      "series": [["2026-11-18", 33], ["2026-11-19", 36], ["2026-11-20", 36], ["2026-11-21", 43], ["2026-11-22", 49], ["2026-11-23", 47], ["2026-11-24", 42], ["2026-11-25", 46], ["2026-11-26", 62], ["2026-11-27", 100], ["2026-11-28", 75], ["2026-11-29", 63], ["2026-11-30", 58], ["2026-12-01", 50], ["2026-12-02", 36], ["2026-12-03", 35], ["2026-12-04", 34], ["2026-12-05", 39], ["2026-12-06", 41], ["2026-12-07", 36], ["2026-12-08", 35], ["2026-12-09", 35], ["2026-12-10", 36], ["2026-12-11", 33], ["2026-12-12", 39], ["2026-12-13", 41], ["2026-12-14", 35], ["2026-12-15", 33]]
     },
     {
       "id": "gt-turkey-trot",
@@ -2699,9 +2662,9 @@
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=turkey%20trot",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "community",
       "kind": "category",
@@ -2714,26 +2677,26 @@
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 10], ["2026-11-19", 10], ["2026-11-20", 11], ["2026-11-21", 15], ["2026-11-22", 17], ["2026-11-23", 18], ["2026-11-24", 19], ["2026-11-25", 37], ["2026-11-26", 100], ["2026-11-27", 18], ["2026-11-28", 7], ["2026-11-29", 4], ["2026-11-30", 3], ["2026-12-01", 2], ["2026-12-02", 1], ["2026-12-03", 1], ["2026-12-04", 1], ["2026-12-05", 1], ["2026-12-06", 1], ["2026-12-07", 0], ["2026-12-08", 0], ["2026-12-09", 0], ["2026-12-10", 0], ["2026-12-11", 0], ["2026-12-12", 0], ["2026-12-13", 0], ["2026-12-14", 0], ["2026-12-15", 0]]
+      "series": [["2026-11-18", 10], ["2026-11-19", 10], ["2026-11-20", 11], ["2026-11-21", 15], ["2026-11-22", 17], ["2026-11-23", 18], ["2026-11-24", 19], ["2026-11-25", 34], ["2026-11-26", 100], ["2026-11-27", 18], ["2026-11-28", 7], ["2026-11-29", 4], ["2026-11-30", 3], ["2026-12-01", 2], ["2026-12-02", 1], ["2026-12-03", 1], ["2026-12-04", 1], ["2026-12-05", 1], ["2026-12-06", 1], ["2026-12-07", 0], ["2026-12-08", 0], ["2026-12-09", 0], ["2026-12-10", 0], ["2026-12-11", 0], ["2026-12-12", 0], ["2026-12-13", 0], ["2026-12-14", 0], ["2026-12-15", 0]]
     },
     {
       "id": "gt-black-friday-running-shoes",
       "topic": "Black Friday running shoe deals",
-      "signal_text": "US Google search interest for 'running shoes black friday' summed to 3 over the 7 complete days to 15 Dec, down 62.5% on the previous 7 days (8). Daily index 0-100, relative to the peak of its 3-month chart.",
+      "signal_text": "US Google search interest for 'running shoes black friday' summed to 6 over the 7 complete days to 15 Dec, unchanged on the previous 7 days (6). Daily index 0-100, relative to the peak of its 3-month chart.",
       "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 3,
-      "change_pct": -62.5,
+      "value": 6,
+      "change_pct": 0.0,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=running%20shoes%20black%20friday",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "gear",
       "kind": "category",
       "keyword": "running shoes black friday",
-      "previousValue": 8,
+      "previousValue": 6,
       "partialToday": {
         "date": "2026-12-16",
         "value": 0
@@ -2741,162 +2704,162 @@
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 0], ["2026-11-19", 9], ["2026-11-20", 8], ["2026-11-21", 10], ["2026-11-22", 15], ["2026-11-23", 26], ["2026-11-24", 15], ["2026-11-25", 19], ["2026-11-26", 39], ["2026-11-27", 100], ["2026-11-28", 36], ["2026-11-29", 25], ["2026-11-30", 7], ["2026-12-01", 0], ["2026-12-02", 2], ["2026-12-03", 1], ["2026-12-04", 1], ["2026-12-05", 1], ["2026-12-06", 1], ["2026-12-07", 1], ["2026-12-08", 1], ["2026-12-09", 0], ["2026-12-10", 1], ["2026-12-11", 0], ["2026-12-12", 1], ["2026-12-13", 1], ["2026-12-14", 0], ["2026-12-15", 0]]
+      "series": [["2026-11-18", 0], ["2026-11-19", 11], ["2026-11-20", 11], ["2026-11-21", 11], ["2026-11-22", 18], ["2026-11-23", 24], ["2026-11-24", 18], ["2026-11-25", 26], ["2026-11-26", 41], ["2026-11-27", 100], ["2026-11-28", 39], ["2026-11-29", 17], ["2026-11-30", 8], ["2026-12-01", 0], ["2026-12-02", 2], ["2026-12-03", 1], ["2026-12-04", 1], ["2026-12-05", 1], ["2026-12-06", 1], ["2026-12-07", 0], ["2026-12-08", 0], ["2026-12-09", 1], ["2026-12-10", 1], ["2026-12-11", 0], ["2026-12-12", 1], ["2026-12-13", 1], ["2026-12-14", 1], ["2026-12-15", 1]]
     },
     {
       "id": "gt-winter-running",
       "topic": "Winter running",
-      "signal_text": "US Google search interest for 'winter running' summed to 250 over the 7 complete days to 15 Dec, up 6.4% on the previous 7 days (235). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 35 (provisional).",
+      "signal_text": "US Google search interest for 'winter running' summed to 277 over the 7 complete days to 15 Dec, up 8.6% on the previous 7 days (255). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 40 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 250,
-      "change_pct": 6.4,
+      "value": 277,
+      "change_pct": 8.6,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=winter%20running",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "womens",
       "kind": "category",
       "keyword": "winter running",
-      "previousValue": 235,
+      "previousValue": 255,
       "partialToday": {
         "date": "2026-12-16",
-        "value": 35
+        "value": 40
       },
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 46], ["2026-11-19", 35], ["2026-11-20", 30], ["2026-11-21", 34], ["2026-11-22", 36], ["2026-11-23", 39], ["2026-11-24", 43], ["2026-11-25", 51], ["2026-11-26", 46], ["2026-11-27", 58], ["2026-11-28", 42], ["2026-11-29", 51], ["2026-11-30", 47], ["2026-12-01", 42], ["2026-12-02", 34], ["2026-12-03", 31], ["2026-12-04", 29], ["2026-12-05", 32], ["2026-12-06", 35], ["2026-12-07", 36], ["2026-12-08", 38], ["2026-12-09", 36], ["2026-12-10", 34], ["2026-12-11", 32], ["2026-12-12", 41], ["2026-12-13", 40], ["2026-12-14", 36], ["2026-12-15", 31]]
+      "series": [["2026-11-18", 50], ["2026-11-19", 39], ["2026-11-20", 32], ["2026-11-21", 39], ["2026-11-22", 43], ["2026-11-23", 43], ["2026-11-24", 44], ["2026-11-25", 54], ["2026-11-26", 49], ["2026-11-27", 61], ["2026-11-28", 45], ["2026-11-29", 56], ["2026-11-30", 52], ["2026-12-01", 45], ["2026-12-02", 37], ["2026-12-03", 33], ["2026-12-04", 31], ["2026-12-05", 35], ["2026-12-06", 38], ["2026-12-07", 39], ["2026-12-08", 42], ["2026-12-09", 40], ["2026-12-10", 37], ["2026-12-11", 35], ["2026-12-12", 45], ["2026-12-13", 43], ["2026-12-14", 39], ["2026-12-15", 38]]
     },
     {
       "id": "gt-gifts-for-runners",
       "topic": "Gifts for runners",
-      "signal_text": "US Google search interest for 'gifts for runners' summed to 574 over the 7 complete days to 15 Dec, up 19.8% on the previous 7 days (479). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 100 (provisional).",
+      "signal_text": "US Google search interest for 'gifts for runners' summed to 592 over the 7 complete days to 15 Dec, up 22.8% on the previous 7 days (482). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 75 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 574,
-      "change_pct": 19.8,
+      "value": 592,
+      "change_pct": 22.8,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=gifts%20for%20runners",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "community",
       "kind": "category",
       "keyword": "gifts for runners",
-      "previousValue": 479,
+      "previousValue": 482,
       "partialToday": {
         "date": "2026-12-16",
-        "value": 100
+        "value": 75
       },
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 0], ["2026-11-19", 45], ["2026-11-20", 0], ["2026-11-21", 0], ["2026-11-22", 54], ["2026-11-23", 61], ["2026-11-24", 34], ["2026-11-25", 39], ["2026-11-26", 0], ["2026-11-27", 93], ["2026-11-28", 78], ["2026-11-29", 75], ["2026-11-30", 75], ["2026-12-01", 79], ["2026-12-02", 57], ["2026-12-03", 56], ["2026-12-04", 49], ["2026-12-05", 70], ["2026-12-06", 82], ["2026-12-07", 81], ["2026-12-08", 84], ["2026-12-09", 74], ["2026-12-10", 76], ["2026-12-11", 71], ["2026-12-12", 92], ["2026-12-13", 98], ["2026-12-14", 91], ["2026-12-15", 72]]
+      "series": [["2026-11-18", 41], ["2026-11-19", 34], ["2026-11-20", 0], ["2026-11-21", 0], ["2026-11-22", 62], ["2026-11-23", 63], ["2026-11-24", 39], ["2026-11-25", 59], ["2026-11-26", 0], ["2026-11-27", 98], ["2026-11-28", 82], ["2026-11-29", 73], ["2026-11-30", 100], ["2026-12-01", 71], ["2026-12-02", 57], ["2026-12-03", 56], ["2026-12-04", 49], ["2026-12-05", 70], ["2026-12-06", 84], ["2026-12-07", 83], ["2026-12-08", 83], ["2026-12-09", 76], ["2026-12-10", 77], ["2026-12-11", 71], ["2026-12-12", 93], ["2026-12-13", 98], ["2026-12-14", 94], ["2026-12-15", 83]]
     },
     {
       "id": "gt-marathon-recovery",
       "topic": "Marathon recovery",
-      "signal_text": "US Google search interest for 'marathon recovery' summed to 237 over the 7 complete days to 15 Dec, down 9.5% on the previous 7 days (262). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 17 (provisional).",
+      "signal_text": "US Google search interest for 'marathon recovery' summed to 186 over the 7 complete days to 15 Dec, down 9.7% on the previous 7 days (206). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 15 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 237,
-      "change_pct": -9.5,
+      "value": 186,
+      "change_pct": -9.7,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=marathon%20recovery",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "recovery",
       "kind": "category",
       "keyword": "marathon recovery",
-      "previousValue": 262,
+      "previousValue": 206,
+      "partialToday": {
+        "date": "2026-12-16",
+        "value": 15
+      },
+      "caveats": [
+        "Index values are relative to the peak of this chart only; do not compare them with other charts."
+      ],
+      "series": [["2026-11-18", 0], ["2026-11-19", 0], ["2026-11-20", 0], ["2026-11-21", 0], ["2026-11-22", 0], ["2026-11-23", 65], ["2026-11-24", 0], ["2026-11-25", 0], ["2026-11-26", 0], ["2026-11-27", 0], ["2026-11-28", 0], ["2026-11-29", 0], ["2026-11-30", 59], ["2026-12-01", 0], ["2026-12-02", 17], ["2026-12-03", 18], ["2026-12-04", 20], ["2026-12-05", 34], ["2026-12-06", 45], ["2026-12-07", 42], ["2026-12-08", 30], ["2026-12-09", 17], ["2026-12-10", 18], ["2026-12-11", 20], ["2026-12-12", 29], ["2026-12-13", 32], ["2026-12-14", 45], ["2026-12-15", 25]]
+    },
+    {
+      "id": "gt-boston-marathon",
+      "topic": "Boston Marathon",
+      "signal_text": "US Google search interest for 'boston marathon' summed to 242 over the 7 complete days to 15 Dec, down 2.8% on the previous 7 days (249). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 25 (provisional).",
+      "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
+      "value": 242,
+      "change_pct": -2.8,
+      "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
+      "source_name": "Google Trends (unofficial web endpoints, best effort)",
+      "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=boston%20marathon",
+      "captured": "2026-12-16T19:25:32Z",
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z",
+      "sourceKey": "google_trends",
+      "beat": "marathon",
+      "kind": "race",
+      "keyword": "boston marathon",
+      "previousValue": 249,
+      "partialToday": {
+        "date": "2026-12-16",
+        "value": 25
+      },
+      "caveats": [
+        "Index values are relative to the peak of this chart only; do not compare them with other charts."
+      ],
+      "series": [["2026-11-18", 24], ["2026-11-19", 23], ["2026-11-20", 25], ["2026-11-21", 25], ["2026-11-22", 39], ["2026-11-23", 29], ["2026-11-24", 21], ["2026-11-25", 24], ["2026-11-26", 29], ["2026-11-27", 25], ["2026-11-28", 28], ["2026-11-29", 35], ["2026-11-30", 31], ["2026-12-01", 31], ["2026-12-02", 31], ["2026-12-03", 39], ["2026-12-04", 29], ["2026-12-05", 37], ["2026-12-06", 42], ["2026-12-07", 35], ["2026-12-08", 36], ["2026-12-09", 32], ["2026-12-10", 29], ["2026-12-11", 26], ["2026-12-12", 42], ["2026-12-13", 48], ["2026-12-14", 36], ["2026-12-15", 29]]
+    },
+    {
+      "id": "gt-shoes-ghost-18",
+      "topic": "Brooks Ghost 18",
+      "signal_text": "US Google search interest for 'ghost 18' summed to 148 over the 7 complete days to 15 Dec, down 12.4% on the previous 7 days (169). Daily index 0-100, relative to the peak of its 1-month five-shoe comparison chart. Today's partial value is 17 (provisional).",
+      "metric": "Google Trends US search interest (0-100 index, 1-month five-shoe comparison chart), sum of the last 7 complete days",
+      "value": 148,
+      "change_pct": -12.4,
+      "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
+      "source_name": "Google Trends (unofficial web endpoints, best effort)",
+      "source_url": "https://trends.google.com/trends/explore?date=today%201-m&geo=US&q=ghost%2018%2Chyperion%20elite%206%2Cclifton%2011%2Calphafly%204%2Cadios%20pro%205",
+      "captured": "2026-12-16T19:25:32Z",
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z",
+      "sourceKey": "google_trends",
+      "beat": "gear",
+      "kind": "brand",
+      "keyword": "ghost 18",
+      "previousValue": 169,
       "partialToday": {
         "date": "2026-12-16",
         "value": 17
       },
       "caveats": [
-        "Index values are relative to the peak of this chart only; do not compare them with other charts."
-      ],
-      "series": [["2026-11-18", 0], ["2026-11-19", 0], ["2026-11-20", 0], ["2026-11-21", 0], ["2026-11-22", 0], ["2026-11-23", 58], ["2026-11-24", 69], ["2026-11-25", 0], ["2026-11-26", 0], ["2026-11-27", 0], ["2026-11-28", 0], ["2026-11-29", 0], ["2026-11-30", 63], ["2026-12-01", 0], ["2026-12-02", 22], ["2026-12-03", 20], ["2026-12-04", 25], ["2026-12-05", 44], ["2026-12-06", 58], ["2026-12-07", 55], ["2026-12-08", 38], ["2026-12-09", 23], ["2026-12-10", 23], ["2026-12-11", 26], ["2026-12-12", 37], ["2026-12-13", 42], ["2026-12-14", 57], ["2026-12-15", 29]]
-    },
-    {
-      "id": "gt-boston-marathon",
-      "topic": "Boston Marathon",
-      "signal_text": "US Google search interest for 'boston marathon' summed to 233 over the 7 complete days to 15 Dec, down 7.2% on the previous 7 days (251). Daily index 0-100, relative to the peak of its 3-month chart. Today's partial value is 26 (provisional).",
-      "metric": "Google Trends US search interest (0-100 index, 3-month chart), sum of the last 7 complete days",
-      "value": 233,
-      "change_pct": -7.2,
-      "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
-      "source_name": "Google Trends (unofficial web endpoints, best effort)",
-      "source_url": "https://trends.google.com/trends/explore?date=today%203-m&geo=US&q=boston%20marathon",
-      "captured": "2026-12-16T04:17:18Z",
-      "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
-      "sourceKey": "google_trends",
-      "beat": "marathon",
-      "kind": "race",
-      "keyword": "boston marathon",
-      "previousValue": 251,
-      "partialToday": {
-        "date": "2026-12-16",
-        "value": 26
-      },
-      "caveats": [
-        "Index values are relative to the peak of this chart only; do not compare them with other charts."
-      ],
-      "series": [["2026-11-18", 26], ["2026-11-19", 25], ["2026-11-20", 24], ["2026-11-21", 24], ["2026-11-22", 38], ["2026-11-23", 29], ["2026-11-24", 21], ["2026-11-25", 25], ["2026-11-26", 28], ["2026-11-27", 24], ["2026-11-28", 26], ["2026-11-29", 37], ["2026-11-30", 32], ["2026-12-01", 33], ["2026-12-02", 31], ["2026-12-03", 40], ["2026-12-04", 28], ["2026-12-05", 38], ["2026-12-06", 44], ["2026-12-07", 35], ["2026-12-08", 35], ["2026-12-09", 31], ["2026-12-10", 28], ["2026-12-11", 26], ["2026-12-12", 41], ["2026-12-13", 45], ["2026-12-14", 36], ["2026-12-15", 26]]
-    },
-    {
-      "id": "gt-shoes-ghost-18",
-      "topic": "Brooks Ghost 18",
-      "signal_text": "US Google search interest for 'ghost 18' summed to 151 over the 7 complete days to 15 Dec, down 12.7% on the previous 7 days (173). Daily index 0-100, relative to the peak of its 1-month five-shoe comparison chart. Today's partial value is 21 (provisional).",
-      "metric": "Google Trends US search interest (0-100 index, 1-month five-shoe comparison chart), sum of the last 7 complete days",
-      "value": 151,
-      "change_pct": -12.7,
-      "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
-      "source_name": "Google Trends (unofficial web endpoints, best effort)",
-      "source_url": "https://trends.google.com/trends/explore?date=today%201-m&geo=US&q=ghost%2018%2Chyperion%20elite%206%2Cclifton%2011%2Calphafly%204%2Cadios%20pro%205",
-      "captured": "2026-12-16T04:17:18Z",
-      "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
-      "sourceKey": "google_trends",
-      "beat": "gear",
-      "kind": "brand",
-      "keyword": "ghost 18",
-      "previousValue": 173,
-      "partialToday": {
-        "date": "2026-12-16",
-        "value": 21
-      },
-      "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts.",
         "The bare keyword 'ghost 18' can also catch searches unrelated to the shoe; read it as an upper bound."
       ],
-      "series": [["2026-11-18", 30], ["2026-11-19", 25], ["2026-11-20", 36], ["2026-11-21", 33], ["2026-11-22", 34], ["2026-11-23", 29], ["2026-11-24", 30], ["2026-11-25", 29], ["2026-11-26", 43], ["2026-11-27", 61], ["2026-11-28", 52], ["2026-11-29", 44], ["2026-11-30", 32], ["2026-12-01", 36], ["2026-12-02", 24], ["2026-12-03", 24], ["2026-12-04", 23], ["2026-12-05", 28], ["2026-12-06", 27], ["2026-12-07", 24], ["2026-12-08", 23], ["2026-12-09", 21], ["2026-12-10", 21], ["2026-12-11", 19], ["2026-12-12", 25], ["2026-12-13", 26], ["2026-12-14", 22], ["2026-12-15", 17]]
+      "series": [["2026-11-18", 30], ["2026-11-19", 26], ["2026-11-20", 30], ["2026-11-21", 33], ["2026-11-22", 32], ["2026-11-23", 26], ["2026-11-24", 28], ["2026-11-25", 33], ["2026-11-26", 37], ["2026-11-27", 61], ["2026-11-28", 56], ["2026-11-29", 45], ["2026-11-30", 34], ["2026-12-01", 34], ["2026-12-02", 24], ["2026-12-03", 23], ["2026-12-04", 22], ["2026-12-05", 27], ["2026-12-06", 27], ["2026-12-07", 24], ["2026-12-08", 22], ["2026-12-09", 20], ["2026-12-10", 20], ["2026-12-11", 19], ["2026-12-12", 24], ["2026-12-13", 25], ["2026-12-14", 21], ["2026-12-15", 19]]
     },
     {
       "id": "gt-shoes-hyperion-elite-6",
       "topic": "Brooks Hyperion Elite 6",
-      "signal_text": "US Google search interest for 'hyperion elite 6' summed to 7 over the 7 complete days to 15 Dec, unchanged on the previous 7 days (7). Daily index 0-100, relative to the peak of its 1-month five-shoe comparison chart. Today's partial value is 1 (provisional).",
+      "signal_text": "US Google search interest for 'hyperion elite 6' summed to 7 over the 7 complete days to 15 Dec, up 16.7% on the previous 7 days (6). Daily index 0-100, relative to the peak of its 1-month five-shoe comparison chart. Today's partial value is 1 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 1-month five-shoe comparison chart), sum of the last 7 complete days",
       "value": 7,
-      "change_pct": 0.0,
+      "change_pct": 16.7,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%201-m&geo=US&q=ghost%2018%2Chyperion%20elite%206%2Cclifton%2011%2Calphafly%204%2Cadios%20pro%205",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "gear",
       "kind": "brand",
       "keyword": "hyperion elite 6",
-      "previousValue": 7,
+      "previousValue": 6,
       "partialToday": {
         "date": "2026-12-16",
         "value": 1
@@ -2904,53 +2867,53 @@
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 0], ["2026-11-19", 0], ["2026-11-20", 0], ["2026-11-21", 0], ["2026-11-22", 0], ["2026-11-23", 0], ["2026-11-24", 0], ["2026-11-25", 0], ["2026-11-26", 0], ["2026-11-27", 0], ["2026-11-28", 0], ["2026-11-29", 0], ["2026-11-30", 0], ["2026-12-01", 0], ["2026-12-02", 1], ["2026-12-03", 1], ["2026-12-04", 1], ["2026-12-05", 1], ["2026-12-06", 1], ["2026-12-07", 1], ["2026-12-08", 1], ["2026-12-09", 1], ["2026-12-10", 1], ["2026-12-11", 1], ["2026-12-12", 1], ["2026-12-13", 1], ["2026-12-14", 1], ["2026-12-15", 1]]
+      "series": [["2026-11-18", 0], ["2026-11-19", 0], ["2026-11-20", 0], ["2026-11-21", 0], ["2026-11-22", 0], ["2026-11-23", 0], ["2026-11-24", 0], ["2026-11-25", 0], ["2026-11-26", 0], ["2026-11-27", 0], ["2026-11-28", 0], ["2026-11-29", 0], ["2026-11-30", 0], ["2026-12-01", 0], ["2026-12-02", 1], ["2026-12-03", 1], ["2026-12-04", 1], ["2026-12-05", 1], ["2026-12-06", 1], ["2026-12-07", 1], ["2026-12-08", 0], ["2026-12-09", 1], ["2026-12-10", 1], ["2026-12-11", 1], ["2026-12-12", 1], ["2026-12-13", 1], ["2026-12-14", 1], ["2026-12-15", 1]]
     },
     {
       "id": "gt-shoes-clifton-11",
       "topic": "HOKA Clifton 11 (competitor)",
-      "signal_text": "US Google search interest for 'clifton 11' summed to 244 over the 7 complete days to 15 Dec, up 2.1% on the previous 7 days (239). Daily index 0-100, relative to the peak of its 1-month five-shoe comparison chart. Today's partial value is 30 (provisional).",
+      "signal_text": "US Google search interest for 'clifton 11' summed to 242 over the 7 complete days to 15 Dec, up 4.3% on the previous 7 days (232). Daily index 0-100, relative to the peak of its 1-month five-shoe comparison chart. Today's partial value is 25 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 1-month five-shoe comparison chart), sum of the last 7 complete days",
-      "value": 244,
-      "change_pct": 2.1,
+      "value": 242,
+      "change_pct": 4.3,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%201-m&geo=US&q=ghost%2018%2Chyperion%20elite%206%2Cclifton%2011%2Calphafly%204%2Cadios%20pro%205",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "gear",
       "kind": "competitor",
       "keyword": "clifton 11",
-      "previousValue": 239,
+      "previousValue": 232,
       "partialToday": {
         "date": "2026-12-16",
-        "value": 30
+        "value": 25
       },
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 29], ["2026-11-19", 30], ["2026-11-20", 36], ["2026-11-21", 32], ["2026-11-22", 39], ["2026-11-23", 44], ["2026-11-24", 39], ["2026-11-25", 48], ["2026-11-26", 39], ["2026-11-27", 100], ["2026-11-28", 79], ["2026-11-29", 61], ["2026-11-30", 70], ["2026-12-01", 52], ["2026-12-02", 32], ["2026-12-03", 31], ["2026-12-04", 32], ["2026-12-05", 37], ["2026-12-06", 39], ["2026-12-07", 35], ["2026-12-08", 33], ["2026-12-09", 33], ["2026-12-10", 32], ["2026-12-11", 31], ["2026-12-12", 39], ["2026-12-13", 43], ["2026-12-14", 36], ["2026-12-15", 30]]
+      "series": [["2026-11-18", 28], ["2026-11-19", 32], ["2026-11-20", 36], ["2026-11-21", 37], ["2026-11-22", 37], ["2026-11-23", 44], ["2026-11-24", 36], ["2026-11-25", 44], ["2026-11-26", 45], ["2026-11-27", 100], ["2026-11-28", 75], ["2026-11-29", 62], ["2026-11-30", 66], ["2026-12-01", 51], ["2026-12-02", 31], ["2026-12-03", 30], ["2026-12-04", 31], ["2026-12-05", 36], ["2026-12-06", 38], ["2026-12-07", 34], ["2026-12-08", 32], ["2026-12-09", 32], ["2026-12-10", 32], ["2026-12-11", 31], ["2026-12-12", 38], ["2026-12-13", 42], ["2026-12-14", 35], ["2026-12-15", 32]]
     },
     {
       "id": "gt-shoes-alphafly-4",
       "topic": "Nike Alphafly 4 (competitor)",
-      "signal_text": "US Google search interest for 'alphafly 4' summed to 48 over the 7 complete days to 15 Dec, up 17.1% on the previous 7 days (41). Daily index 0-100, relative to the peak of its 1-month five-shoe comparison chart. Today's partial value is 5 (provisional).",
+      "signal_text": "US Google search interest for 'alphafly 4' summed to 47 over the 7 complete days to 15 Dec, up 17.5% on the previous 7 days (40). Daily index 0-100, relative to the peak of its 1-month five-shoe comparison chart. Today's partial value is 5 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 1-month five-shoe comparison chart), sum of the last 7 complete days",
-      "value": 48,
-      "change_pct": 17.1,
+      "value": 47,
+      "change_pct": 17.5,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%201-m&geo=US&q=ghost%2018%2Chyperion%20elite%206%2Cclifton%2011%2Calphafly%204%2Cadios%20pro%205",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "gear",
       "kind": "competitor",
       "keyword": "alphafly 4",
-      "previousValue": 41,
+      "previousValue": 40,
       "partialToday": {
         "date": "2026-12-16",
         "value": 5
@@ -2958,55 +2921,83 @@
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 0], ["2026-11-19", 9], ["2026-11-20", 0], ["2026-11-21", 0], ["2026-11-22", 8], ["2026-11-23", 6], ["2026-11-24", 8], ["2026-11-25", 9], ["2026-11-26", 8], ["2026-11-27", 10], ["2026-11-28", 8], ["2026-11-29", 12], ["2026-11-30", 10], ["2026-12-01", 7], ["2026-12-02", 5], ["2026-12-03", 6], ["2026-12-04", 6], ["2026-12-05", 6], ["2026-12-06", 6], ["2026-12-07", 6], ["2026-12-08", 6], ["2026-12-09", 6], ["2026-12-10", 7], ["2026-12-11", 8], ["2026-12-12", 7], ["2026-12-13", 7], ["2026-12-14", 7], ["2026-12-15", 6]]
+      "series": [["2026-11-18", 0], ["2026-11-19", 11], ["2026-11-20", 0], ["2026-11-21", 8], ["2026-11-22", 0], ["2026-11-23", 0], ["2026-11-24", 0], ["2026-11-25", 10], ["2026-11-26", 7], ["2026-11-27", 10], ["2026-11-28", 0], ["2026-11-29", 12], ["2026-11-30", 8], ["2026-12-01", 7], ["2026-12-02", 5], ["2026-12-03", 6], ["2026-12-04", 6], ["2026-12-05", 6], ["2026-12-06", 6], ["2026-12-07", 5], ["2026-12-08", 6], ["2026-12-09", 6], ["2026-12-10", 6], ["2026-12-11", 9], ["2026-12-12", 6], ["2026-12-13", 7], ["2026-12-14", 7], ["2026-12-15", 6]]
     },
     {
       "id": "gt-shoes-adios-pro-5",
       "topic": "adidas Adios Pro 5 (competitor)",
-      "signal_text": "US Google search interest for 'adios pro 5' summed to 33 over the 7 complete days to 15 Dec, down 21.4% on the previous 7 days (42). Daily index 0-100, relative to the peak of its 1-month five-shoe comparison chart. Today's partial value is 5 (provisional).",
+      "signal_text": "US Google search interest for 'adios pro 5' summed to 32 over the 7 complete days to 15 Dec, down 17.9% on the previous 7 days (39). Daily index 0-100, relative to the peak of its 1-month five-shoe comparison chart. Today's partial value is 4 (provisional).",
       "metric": "Google Trends US search interest (0-100 index, 1-month five-shoe comparison chart), sum of the last 7 complete days",
-      "value": 33,
-      "change_pct": -21.4,
+      "value": 32,
+      "change_pct": -17.9,
       "window": "2026-12-09 to 2026-12-15 vs 2026-12-02 to 2026-12-08",
       "source_name": "Google Trends (unofficial web endpoints, best effort)",
       "source_url": "https://trends.google.com/trends/explore?date=today%201-m&geo=US&q=ghost%2018%2Chyperion%20elite%206%2Cclifton%2011%2Calphafly%204%2Cadios%20pro%205",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "google_trends",
       "beat": "gear",
       "kind": "competitor",
       "keyword": "adios pro 5",
-      "previousValue": 42,
+      "previousValue": 39,
       "partialToday": {
         "date": "2026-12-16",
-        "value": 5
+        "value": 4
       },
       "caveats": [
         "Index values are relative to the peak of this chart only; do not compare them with other charts."
       ],
-      "series": [["2026-11-18", 0], ["2026-11-19", 0], ["2026-11-20", 0], ["2026-11-21", 0], ["2026-11-22", 0], ["2026-11-23", 0], ["2026-11-24", 0], ["2026-11-25", 0], ["2026-11-26", 8], ["2026-11-27", 7], ["2026-11-28", 0], ["2026-11-29", 0], ["2026-11-30", 0], ["2026-12-01", 0], ["2026-12-02", 4], ["2026-12-03", 5], ["2026-12-04", 13], ["2026-12-05", 6], ["2026-12-06", 5], ["2026-12-07", 5], ["2026-12-08", 4], ["2026-12-09", 7], ["2026-12-10", 6], ["2026-12-11", 4], ["2026-12-12", 5], ["2026-12-13", 4], ["2026-12-14", 4], ["2026-12-15", 3]]
+      "series": [["2026-11-18", 0], ["2026-11-19", 0], ["2026-11-20", 0], ["2026-11-21", 0], ["2026-11-22", 0], ["2026-11-23", 0], ["2026-11-24", 0], ["2026-11-25", 0], ["2026-11-26", 0], ["2026-11-27", 0], ["2026-11-28", 0], ["2026-11-29", 0], ["2026-11-30", 0], ["2026-12-01", 6], ["2026-12-02", 3], ["2026-12-03", 4], ["2026-12-04", 12], ["2026-12-05", 6], ["2026-12-06", 5], ["2026-12-07", 5], ["2026-12-08", 4], ["2026-12-09", 6], ["2026-12-10", 6], ["2026-12-11", 4], ["2026-12-12", 5], ["2026-12-13", 4], ["2026-12-14", 4], ["2026-12-15", 3]]
     },
     {
       "id": "yt-bench-fastest-video",
       "topic": "Fastest-moving bench video this week",
-      "signal_text": "'11 Easy Healthy Habits to Lock in for 2027' by Keltie O'Connor (beginner beat) has 108,074 views (RSS) 3.5 days after publishing, about 30,775 a day: the fastest of 5 bench videos published in the last 7 days and at least 24 hours old.",
+      "signal_text": "'How I Ran 2:24 in My First Marathon (not what you would expect...)' by Allie Ostrander (womens beat) has 103,411 views (RSS) 1.0 days after publishing, about 101,636 a day: the fastest of 21 bench videos published in the last 7 days and at least 24 hours old.",
       "metric": "YouTube views (RSS) per day since publish",
-      "value": 30775,
+      "value": 101636,
       "change_pct": null,
       "window": "video uploads published 2026-12-09 to 2026-12-16, at least 24 hours old",
-      "source_name": "YouTube channel RSS feed (Keltie O'Connor)",
-      "source_url": "https://www.youtube.com/watch?v=cxkTHjeltTE",
-      "captured": "2026-12-16T04:17:18Z",
+      "source_name": "YouTube channel RSS feed (Allie Ostrander)",
+      "source_url": "https://www.youtube.com/watch?v=j4wOb_4jHQk",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "youtube_rss",
-      "beat": "beginner",
+      "beat": "womens",
       "kind": "bench",
-      "caveats": [
-        "10 of 16 bench feeds could not be read this run."
-      ],
+      "caveats": [],
       "supporting": [
+        {
+          "title": "How I Ran 2:24 in My First Marathon (not what you would expect...)",
+          "channel": "Allie Ostrander",
+          "beat": "womens",
+          "videoId": "j4wOb_4jHQk",
+          "url": "https://www.youtube.com/watch?v=j4wOb_4jHQk",
+          "published": "2026-12-15T19:00:23Z",
+          "views": 103411,
+          "viewsPerDay": 101636
+        },
+        {
+          "title": "The Most INSANE Valencia Marathon There Has EVER BEEN?!",
+          "channel": "Ben Is Running",
+          "beat": "marathon",
+          "videoId": "ODIGKOWDhD8",
+          "url": "https://www.youtube.com/watch?v=ODIGKOWDhD8",
+          "published": "2026-12-13T16:00:25Z",
+          "views": 106325,
+          "viewsPerDay": 33835
+        },
+        {
+          "title": "Doing My Next Marathon VERY Differently",
+          "channel": "Phily Bowden",
+          "beat": "marathon",
+          "videoId": "WAFqUxLI8kY",
+          "url": "https://www.youtube.com/watch?v=WAFqUxLI8kY",
+          "published": "2026-12-10T19:00:02Z",
+          "views": 180873,
+          "viewsPerDay": 30057
+        },
         {
           "title": "11 Easy Healthy Habits to Lock in for 2027",
           "channel": "Keltie O'Connor",
@@ -3014,71 +3005,59 @@
           "videoId": "cxkTHjeltTE",
           "url": "https://www.youtube.com/watch?v=cxkTHjeltTE",
           "published": "2026-12-12T16:00:19Z",
-          "views": 108074,
-          "viewsPerDay": 30775
+          "views": 113003,
+          "viewsPerDay": 27279
         },
         {
-          "title": "the running event 2026 - TRE",
-          "channel": "kofuzi",
-          "beat": "gear",
-          "videoId": "JrxjWa6cvrI",
-          "url": "https://www.youtube.com/watch?v=JrxjWa6cvrI",
-          "published": "2026-12-12T20:02:17Z",
-          "views": 44644,
-          "viewsPerDay": 13351
-        },
-        {
-          "title": "How to Choose Your Racing Shoe? Best Options for 5k, 10k, Half, and Full Marathon",
-          "channel": "Doctors of Running",
-          "beat": "gear",
-          "videoId": "1ccx7Yzq5m4",
-          "url": "https://www.youtube.com/watch?v=1ccx7Yzq5m4",
-          "published": "2026-12-13T14:49:45Z",
-          "views": 6528,
-          "viewsPerDay": 2549
-        },
-        {
-          "title": "“LOCK IN” before 2027❄️🎧💸 week of winter arc, running a 5k every day (& half marathon training??)",
-          "channel": "NK Medani",
-          "beat": "beginner",
-          "videoId": "HSzzwyrnAFo",
-          "url": "https://www.youtube.com/watch?v=HSzzwyrnAFo",
-          "published": "2026-12-13T20:00:21Z",
-          "views": 5064,
-          "viewsPerDay": 2159
-        },
-        {
-          "title": "I Nearly PASSED OUT Trying to Win Nike Alphafly 4s!",
-          "channel": "Crown my Run",
-          "beat": "community",
-          "videoId": "bDmiVhZRpys",
-          "url": "https://www.youtube.com/watch?v=bDmiVhZRpys",
-          "published": "2026-12-09T19:32:29Z",
-          "views": 12086,
-          "viewsPerDay": 1899
+          "title": "Fastpacking One of America's Least Visited National Parks (North Cascades)",
+          "channel": "Jeff Pelletier",
+          "beat": "trail",
+          "videoId": "MMsWrH1hn8s",
+          "url": "https://www.youtube.com/watch?v=MMsWrH1hn8s",
+          "published": "2026-12-12T19:01:44Z",
+          "views": 88037,
+          "viewsPerDay": 21919
         }
       ]
     },
     {
       "id": "yt-bench-fastest-short",
       "topic": "Fastest-moving bench Short this week",
-      "signal_text": "'CHRISTMAS TRANSFORMATION 😂🎄🎅🏻 # #running #christmas #hairstyle' by The Fashion Jogger (shorts beat) has 290,717 views (RSS) 3.4 days after publishing, about 84,676 a day: the fastest of 5 bench Shorts published in the last 7 days and at least 24 hours old.",
+      "signal_text": "'My marathon debut was not what I expected 🤔' by Allie Ostrander (womens beat) has 897,763 views (RSS) 2.9 days after publishing, about 312,706 a day: the fastest of 27 bench Shorts published in the last 7 days and at least 24 hours old.",
       "metric": "YouTube views (RSS) per day since publish",
-      "value": 84676,
+      "value": 312706,
       "change_pct": null,
       "window": "Short uploads published 2026-12-09 to 2026-12-16, at least 24 hours old",
-      "source_name": "YouTube channel RSS feed (The Fashion Jogger)",
-      "source_url": "https://www.youtube.com/shorts/OoRsJTfI07Q",
-      "captured": "2026-12-16T04:17:18Z",
+      "source_name": "YouTube channel RSS feed (Allie Ostrander)",
+      "source_url": "https://www.youtube.com/shorts/TwgR9cLjzTI",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "youtube_rss",
-      "beat": "shorts",
+      "beat": "womens",
       "kind": "bench",
-      "caveats": [
-        "10 of 16 bench feeds could not be read this run."
-      ],
+      "caveats": [],
       "supporting": [
+        {
+          "title": "My marathon debut was not what I expected 🤔",
+          "channel": "Allie Ostrander",
+          "beat": "womens",
+          "videoId": "TwgR9cLjzTI",
+          "url": "https://www.youtube.com/shorts/TwgR9cLjzTI",
+          "published": "2026-12-13T22:31:22Z",
+          "views": 897763,
+          "viewsPerDay": 312706
+        },
+        {
+          "title": "marathon aftermath 🫠",
+          "channel": "Allie Ostrander",
+          "beat": "womens",
+          "videoId": "arbxY-RcwAk",
+          "url": "https://www.youtube.com/shorts/arbxY-RcwAk",
+          "published": "2026-12-12T21:46:15Z",
+          "views": 1210530,
+          "viewsPerDay": 310211
+        },
         {
           "title": "CHRISTMAS TRANSFORMATION 😂🎄🎅🏻 # #running #christmas #hairstyle",
           "channel": "The Fashion Jogger",
@@ -3086,77 +3065,57 @@
           "videoId": "OoRsJTfI07Q",
           "url": "https://www.youtube.com/shorts/OoRsJTfI07Q",
           "published": "2026-12-12T17:53:21Z",
-          "views": 290717,
-          "viewsPerDay": 84676
+          "views": 295221,
+          "viewsPerDay": 72643
         },
         {
-          "title": "What my Fiancé texted me during my marathon 😅",
-          "channel": "Keltie O'Connor",
-          "beat": "beginner",
-          "videoId": "_yPWsqJrGe0",
-          "url": "https://www.youtube.com/shorts/_yPWsqJrGe0",
-          "published": "2026-12-13T16:00:16Z",
-          "views": 48971,
-          "viewsPerDay": 19496
-        },
-        {
-          "title": "WINTER RUNS HIT DIFFERENT ❄️💙 #running #winter #motivation",
-          "channel": "The Fashion Jogger",
+          "title": "#runner #running #relatable #fitness #workout #run #comedy #skit #crosscountry #trackandfield #track",
+          "channel": "Andi Renay",
           "beat": "shorts",
-          "videoId": "vPvYZZ_WKq8",
-          "url": "https://www.youtube.com/shorts/vPvYZZ_WKq8",
-          "published": "2026-12-11T17:08:58Z",
-          "views": 54835,
-          "viewsPerDay": 12283
+          "videoId": "aiLoA_vsQ4A",
+          "url": "https://www.youtube.com/shorts/aiLoA_vsQ4A",
+          "published": "2026-12-14T02:24:06Z",
+          "views": 100910,
+          "viewsPerDay": 37245
         },
         {
-          "title": "2027 is coming 💪 DO IT NOW 🖤 #2027 #running #motivation",
-          "channel": "The Fashion Jogger",
-          "beat": "shorts",
-          "videoId": "08DmpJ1WcEk",
-          "url": "https://www.youtube.com/shorts/08DmpJ1WcEk",
-          "published": "2026-12-09T17:16:22Z",
-          "views": 41371,
-          "viewsPerDay": 6405
-        },
-        {
-          "title": "DON’T BELIEVE IN FAILURE 💪 #running #motivation #life",
-          "channel": "The Fashion Jogger",
-          "beat": "shorts",
-          "videoId": "A5FdGMXx9xs",
-          "url": "https://www.youtube.com/shorts/A5FdGMXx9xs",
-          "published": "2026-12-13T17:46:37Z",
-          "views": 6039,
-          "viewsPerDay": 2477
+          "title": "2 BIG Goals I'm Chasing Before 2027",
+          "channel": "Noah Anderson",
+          "beat": "community",
+          "videoId": "DOIWfa3TCkc",
+          "url": "https://www.youtube.com/shorts/DOIWfa3TCkc",
+          "published": "2026-12-12T23:10:00Z",
+          "views": 121218,
+          "viewsPerDay": 31533
         }
       ]
     },
     {
       "id": "yt-kw-brooks",
       "topic": "Brooks shoes on YouTube (any model)",
-      "signal_text": "3 uploads in the last 14 days from 2 tracked channels (1 from the bench, 2 from watch channels) match this topic in the title, with 22,471 views in total (RSS). Most viewed: 'Brooks Glycerin Max 3' by kofuzi, 15,029 views.",
+      "signal_text": "4 uploads in the last 14 days from 3 tracked channels (1 from the bench, 3 from watch channels) match this topic in the title, with 35,775 views in total (RSS). Most viewed: 'Brooks Glycerin Max 3' by kofuzi, 20,358 views.",
       "metric": "YouTube views (RSS) summed over matching uploads published in the last 14 days",
-      "value": 22471,
+      "value": 35775,
       "change_pct": null,
       "window": "uploads published 2026-12-02 to 2026-12-16",
-      "source_name": "YouTube channel RSS feeds (6 bench + 2 watch channels: The Run Testers, Ben Parkes)",
+      "source_name": "YouTube channel RSS feeds (16 bench + 3 watch channels: Believe in the Run, The Run Testers, Ben Parkes)",
       "source_url": "https://www.youtube.com/watch?v=hKQm-Beg0Os",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "youtube_rss",
       "beat": "gear",
       "kind": "brand",
-      "uploads": 3,
+      "uploads": 4,
       "benchUploads": 1,
       "channels": [
+        "Believe in the Run",
         "The Run Testers",
         "kofuzi"
       ],
       "caveats": [
         "Keyword match on video titles; a match does not mean the video is about the brand or product.",
-        "The feed holds only each channel's latest 15 uploads; The Run Testers posted more than that in 14 days, so their counts are floors.",
-        "10 of 16 bench feeds could not be read this run."
+        "The feed holds only each channel's latest 15 uploads; Andi Renay, Believe in the Run, The Run Testers posted more than that in 14 days, so their counts are floors."
       ],
       "supporting": [
         {
@@ -3166,7 +3125,17 @@
           "videoId": "hKQm-Beg0Os",
           "url": "https://www.youtube.com/watch?v=hKQm-Beg0Os",
           "published": "2026-12-15T12:30:39Z",
-          "views": 15029,
+          "views": 20358,
+          "isShort": false
+        },
+        {
+          "title": "Brooks 2027 Trail Preview | The Running Event 2026",
+          "channel": "Believe in the Run",
+          "onBench": false,
+          "videoId": "xIFT0MvABuw",
+          "url": "https://www.youtube.com/watch?v=xIFT0MvABuw",
+          "published": "2026-12-08T17:45:25Z",
+          "views": 7838,
           "isShort": false
         },
         {
@@ -3176,7 +3145,7 @@
           "videoId": "_E3pdDyZ_H8",
           "url": "https://www.youtube.com/watch?v=_E3pdDyZ_H8",
           "published": "2026-12-11T14:59:16Z",
-          "views": 5524,
+          "views": 5620,
           "isShort": false
         },
         {
@@ -3186,7 +3155,7 @@
           "videoId": "btXTEbjf8c8",
           "url": "https://www.youtube.com/shorts/btXTEbjf8c8",
           "published": "2026-12-12T13:59:20Z",
-          "views": 1918,
+          "views": 1959,
           "isShort": true
         }
       ]
@@ -3194,16 +3163,16 @@
     {
       "id": "yt-kw-super-shoes",
       "topic": "Super shoes and carbon plates",
-      "signal_text": "1 upload in the last 14 days from 1 tracked channel (0 from the bench, 1 from watch channels) matches this topic in the title, with 16,047 views in total (RSS). Most viewed: 'Salomon SLAB SLR Max First Run: First impressions of the mega-stack Sunday Long Run super shoe' by The Run Testers, 16,047 views.",
+      "signal_text": "1 upload in the last 14 days from 1 tracked channel (0 from the bench, 1 from watch channels) matches this topic in the title, with 16,180 views in total (RSS). Most viewed: 'Salomon SLAB SLR Max First Run: First impressions of the mega-stack Sunday Long Run super shoe' by The Run Testers, 16,180 views.",
       "metric": "YouTube views (RSS) summed over matching uploads published in the last 14 days",
-      "value": 16047,
+      "value": 16180,
       "change_pct": null,
       "window": "uploads published 2026-12-02 to 2026-12-16",
-      "source_name": "YouTube channel RSS feeds (6 bench + 2 watch channels: The Run Testers, Ben Parkes)",
+      "source_name": "YouTube channel RSS feeds (16 bench + 3 watch channels: Believe in the Run, The Run Testers, Ben Parkes)",
       "source_url": "https://www.youtube.com/watch?v=ytez6SHQswE",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "youtube_rss",
       "beat": "gear",
       "kind": "category",
@@ -3214,8 +3183,7 @@
       ],
       "caveats": [
         "Keyword match on video titles; a match does not mean the video is about the brand or product.",
-        "The feed holds only each channel's latest 15 uploads; The Run Testers posted more than that in 14 days, so their counts are floors.",
-        "10 of 16 bench feeds could not be read this run."
+        "The feed holds only each channel's latest 15 uploads; Andi Renay, Believe in the Run, The Run Testers posted more than that in 14 days, so their counts are floors."
       ],
       "supporting": [
         {
@@ -3225,37 +3193,134 @@
           "videoId": "ytez6SHQswE",
           "url": "https://www.youtube.com/watch?v=ytez6SHQswE",
           "published": "2026-12-08T07:19:23Z",
-          "views": 16047,
+          "views": 16180,
           "isShort": false
+        }
+      ]
+    },
+    {
+      "id": "yt-kw-run-club",
+      "topic": "Run clubs and parkrun",
+      "signal_text": "1 upload in the last 14 days from 1 tracked channel (1 from the bench, 0 from watch channels) matches this topic in the title, with 4,406 views in total (RSS). Most viewed: 'The WORST Thing I've EVER Heard at Parkrun?!' by Crown my Run, 4,406 views.",
+      "metric": "YouTube views (RSS) summed over matching uploads published in the last 14 days",
+      "value": 4406,
+      "change_pct": null,
+      "window": "uploads published 2026-12-02 to 2026-12-16",
+      "source_name": "YouTube channel RSS feeds (16 bench + 3 watch channels: Believe in the Run, The Run Testers, Ben Parkes)",
+      "source_url": "https://www.youtube.com/watch?v=JN3fqNMXzCk",
+      "captured": "2026-12-16T19:25:32Z",
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z",
+      "sourceKey": "youtube_rss",
+      "beat": "community",
+      "kind": "category",
+      "uploads": 1,
+      "benchUploads": 1,
+      "channels": [
+        "Crown my Run"
+      ],
+      "caveats": [
+        "Keyword match on video titles; a match does not mean the video is about the brand or product.",
+        "The feed holds only each channel's latest 15 uploads; Andi Renay, Believe in the Run, The Run Testers posted more than that in 14 days, so their counts are floors."
+      ],
+      "supporting": [
+        {
+          "title": "The WORST Thing I've EVER Heard at Parkrun?!",
+          "channel": "Crown my Run",
+          "onBench": true,
+          "videoId": "JN3fqNMXzCk",
+          "url": "https://www.youtube.com/watch?v=JN3fqNMXzCk",
+          "published": "2026-12-16T09:13:30Z",
+          "views": 4406,
+          "isShort": false
+        }
+      ]
+    },
+    {
+      "id": "yt-kw-beginner",
+      "topic": "Beginner running",
+      "signal_text": "3 uploads in the last 14 days from 1 tracked channel (3 from the bench, 0 from watch channels) match this topic in the title, with 304,517 views in total (RSS). Most viewed: 'Everything Has Led to This | My First Marathon' by Allie Ostrander, 151,380 views.",
+      "metric": "YouTube views (RSS) summed over matching uploads published in the last 14 days",
+      "value": 304517,
+      "change_pct": null,
+      "window": "uploads published 2026-12-02 to 2026-12-16",
+      "source_name": "YouTube channel RSS feeds (16 bench + 3 watch channels: Believe in the Run, The Run Testers, Ben Parkes)",
+      "source_url": "https://www.youtube.com/watch?v=e_ANAgAcJ3Y",
+      "captured": "2026-12-16T19:25:32Z",
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z",
+      "sourceKey": "youtube_rss",
+      "beat": "beginner",
+      "kind": "category",
+      "uploads": 3,
+      "benchUploads": 3,
+      "channels": [
+        "Allie Ostrander"
+      ],
+      "caveats": [
+        "Keyword match on video titles; a match does not mean the video is about the brand or product.",
+        "The feed holds only each channel's latest 15 uploads; Andi Renay, Believe in the Run, The Run Testers posted more than that in 14 days, so their counts are floors."
+      ],
+      "supporting": [
+        {
+          "title": "Everything Has Led to This | My First Marathon",
+          "channel": "Allie Ostrander",
+          "onBench": true,
+          "videoId": "e_ANAgAcJ3Y",
+          "url": "https://www.youtube.com/watch?v=e_ANAgAcJ3Y",
+          "published": "2026-12-03T19:00:14Z",
+          "views": 151380,
+          "isShort": false
+        },
+        {
+          "title": "How I Ran 2:24 in My First Marathon (not what you would expect...)",
+          "channel": "Allie Ostrander",
+          "onBench": true,
+          "videoId": "j4wOb_4jHQk",
+          "url": "https://www.youtube.com/watch?v=j4wOb_4jHQk",
+          "published": "2026-12-15T19:00:23Z",
+          "views": 103411,
+          "isShort": false
+        },
+        {
+          "title": "POV: hyping myself up to race my first marathon",
+          "channel": "Allie Ostrander",
+          "onBench": true,
+          "videoId": "4yKP71jRNaI",
+          "url": "https://www.youtube.com/shorts/4yKP71jRNaI",
+          "published": "2026-12-04T23:08:45Z",
+          "views": 49726,
+          "isShort": true
         }
       ]
     },
     {
       "id": "yt-kw-trail-ultra",
       "topic": "Trail and ultra",
-      "signal_text": "3 uploads in the last 14 days from 2 tracked channels (2 from the bench, 1 from watch channels) match this topic in the title, with 14,025 views in total (RSS). Most viewed: 'adidas adizero EVO SL 2 after 100 Miles' by Doctors of Running, 6,421 views.",
+      "signal_text": "5 uploads in the last 14 days from 4 tracked channels (2 from the bench, 3 from watch channels) match this topic in the title, with 37,681 views in total (RSS). Most viewed: 'adidas adizero EVO SL 2 after 100 Miles' by Doctors of Running, 12,035 views.",
       "metric": "YouTube views (RSS) summed over matching uploads published in the last 14 days",
-      "value": 14025,
+      "value": 37681,
       "change_pct": null,
       "window": "uploads published 2026-12-02 to 2026-12-16",
-      "source_name": "YouTube channel RSS feeds (6 bench + 2 watch channels: The Run Testers, Ben Parkes)",
+      "source_name": "YouTube channel RSS feeds (16 bench + 3 watch channels: Believe in the Run, The Run Testers, Ben Parkes)",
       "source_url": "https://www.youtube.com/watch?v=n_7_Qeqi8ns",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "youtube_rss",
       "beat": "trail",
       "kind": "category",
-      "uploads": 3,
+      "uploads": 5,
       "benchUploads": 2,
       "channels": [
+        "Believe in the Run",
         "Doctors of Running",
+        "Run4Adventure",
         "The Run Testers"
       ],
       "caveats": [
         "Keyword match on video titles; a match does not mean the video is about the brand or product.",
-        "The feed holds only each channel's latest 15 uploads; The Run Testers posted more than that in 14 days, so their counts are floors.",
-        "10 of 16 bench feeds could not be read this run."
+        "The feed holds only each channel's latest 15 uploads; Andi Renay, Believe in the Run, The Run Testers posted more than that in 14 days, so their counts are floors."
       ],
       "supporting": [
         {
@@ -3265,7 +3330,37 @@
           "videoId": "n_7_Qeqi8ns",
           "url": "https://www.youtube.com/watch?v=n_7_Qeqi8ns",
           "published": "2026-12-15T17:05:55Z",
-          "views": 6421,
+          "views": 12035,
+          "isShort": false
+        },
+        {
+          "title": "Brooks 2027 Trail Preview | The Running Event 2026",
+          "channel": "Believe in the Run",
+          "onBench": false,
+          "videoId": "xIFT0MvABuw",
+          "url": "https://www.youtube.com/watch?v=xIFT0MvABuw",
+          "published": "2026-12-08T17:45:25Z",
+          "views": 7838,
+          "isShort": false
+        },
+        {
+          "title": "VJ FURY First Run Review | Is This the ULTIMATE Winter Trail Running Shoe? | Run4Adventure",
+          "channel": "Run4Adventure",
+          "onBench": true,
+          "videoId": "SnFRkX4xhdI",
+          "url": "https://www.youtube.com/watch?v=SnFRkX4xhdI",
+          "published": "2026-12-12T19:00:32Z",
+          "views": 6700,
+          "isShort": false
+        },
+        {
+          "title": "KEEN 2027 Trail Preview | The Running Event 2026",
+          "channel": "Believe in the Run",
+          "onBench": false,
+          "videoId": "R9uXWgwmmNM",
+          "url": "https://www.youtube.com/watch?v=R9uXWgwmmNM",
+          "published": "2026-12-09T18:00:04Z",
+          "views": 5994,
           "isShort": false
         },
         {
@@ -3275,17 +3370,123 @@
           "videoId": "odFAAg5qJO0",
           "url": "https://www.youtube.com/watch?v=odFAAg5qJO0",
           "published": "2026-12-10T08:14:04Z",
-          "views": 5086,
+          "views": 5114,
+          "isShort": false
+        }
+      ]
+    },
+    {
+      "id": "yt-kw-injury-recovery",
+      "topic": "Injury, pain and recovery (health topic: claims register applies)",
+      "signal_text": "6 uploads in the last 14 days from 1 tracked channel (6 from the bench, 0 from watch channels) match this topic in the title, with 23,519 views in total (RSS). Most viewed: 'Do This 11-Min Laid Down Stretch After Every Hard Run' by Run Better with Ash, 5,637 views.",
+      "metric": "YouTube views (RSS) summed over matching uploads published in the last 14 days",
+      "value": 23519,
+      "change_pct": null,
+      "window": "uploads published 2026-12-02 to 2026-12-16",
+      "source_name": "YouTube channel RSS feeds (16 bench + 3 watch channels: Believe in the Run, The Run Testers, Ben Parkes)",
+      "source_url": "https://www.youtube.com/watch?v=BVDyI0I52Bk",
+      "captured": "2026-12-16T19:25:32Z",
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z",
+      "sourceKey": "youtube_rss",
+      "beat": "recovery",
+      "kind": "health",
+      "uploads": 6,
+      "benchUploads": 6,
+      "channels": [
+        "Run Better with Ash"
+      ],
+      "caveats": [
+        "Keyword match on video titles; a match does not mean the video is about the brand or product.",
+        "The feed holds only each channel's latest 15 uploads; Andi Renay, Believe in the Run, The Run Testers posted more than that in 14 days, so their counts are floors."
+      ],
+      "supporting": [
+        {
+          "title": "Do This 11-Min Laid Down Stretch After Every Hard Run",
+          "channel": "Run Better with Ash",
+          "onBench": true,
+          "videoId": "BVDyI0I52Bk",
+          "url": "https://www.youtube.com/watch?v=BVDyI0I52Bk",
+          "published": "2026-12-05T00:15:11Z",
+          "views": 5637,
           "isShort": false
         },
         {
-          "title": "I Ran 100 Miles in the Veloci Featherweight. And I Loved It?",
-          "channel": "Doctors of Running",
+          "title": "Speed Up Recovery Fast: 10-Minute Post-Run Stretch",
+          "channel": "Run Better with Ash",
           "onBench": true,
-          "videoId": "ViJhQsuJRXE",
-          "url": "https://www.youtube.com/watch?v=ViJhQsuJRXE",
-          "published": "2026-12-02T09:00:05Z",
-          "views": 2518,
+          "videoId": "dgmEf6MSHQc",
+          "url": "https://www.youtube.com/watch?v=dgmEf6MSHQc",
+          "published": "2026-12-12T00:15:32Z",
+          "views": 4691,
+          "isShort": false
+        },
+        {
+          "title": "15MIN Rest Day Recovery Stretch For Runners",
+          "channel": "Run Better with Ash",
+          "onBench": true,
+          "videoId": "VwYakg6CDgQ",
+          "url": "https://www.youtube.com/watch?v=VwYakg6CDgQ",
+          "published": "2026-12-06T00:15:08Z",
+          "views": 3930,
+          "isShort": false
+        },
+        {
+          "title": "Unlock Tight Muscles: 12-Min Daily Runner's Stretch",
+          "channel": "Run Better with Ash",
+          "onBench": true,
+          "videoId": "6_7iFUDuWAI",
+          "url": "https://www.youtube.com/watch?v=6_7iFUDuWAI",
+          "published": "2026-12-08T00:15:07Z",
+          "views": 3531,
+          "isShort": false
+        },
+        {
+          "title": "24 MIN Glute Strength For Runners to Run Better",
+          "channel": "Run Better with Ash",
+          "onBench": true,
+          "videoId": "wut9jthBciI",
+          "url": "https://www.youtube.com/watch?v=wut9jthBciI",
+          "published": "2026-12-07T00:15:11Z",
+          "views": 3365,
+          "isShort": false
+        }
+      ]
+    },
+    {
+      "id": "yt-kw-gift-guide",
+      "topic": "Gift guides for runners",
+      "signal_text": "1 upload in the last 14 days from 1 tracked channel (1 from the bench, 0 from watch channels) matches this topic in the title, with 8,636 views in total (RSS). Most viewed: 'BEST Christmas Gifts for RUNNERS 2026 | Budget gifts under £120 | Run4Adventure' by Run4Adventure, 8,636 views.",
+      "metric": "YouTube views (RSS) summed over matching uploads published in the last 14 days",
+      "value": 8636,
+      "change_pct": null,
+      "window": "uploads published 2026-12-02 to 2026-12-16",
+      "source_name": "YouTube channel RSS feeds (16 bench + 3 watch channels: Believe in the Run, The Run Testers, Ben Parkes)",
+      "source_url": "https://www.youtube.com/watch?v=MPQGwaIhLsk",
+      "captured": "2026-12-16T19:25:32Z",
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z",
+      "sourceKey": "youtube_rss",
+      "beat": "gear",
+      "kind": "category",
+      "uploads": 1,
+      "benchUploads": 1,
+      "channels": [
+        "Run4Adventure"
+      ],
+      "caveats": [
+        "Keyword match on video titles; a match does not mean the video is about the brand or product.",
+        "The feed holds only each channel's latest 15 uploads; Andi Renay, Believe in the Run, The Run Testers posted more than that in 14 days, so their counts are floors."
+      ],
+      "supporting": [
+        {
+          "title": "BEST Christmas Gifts for RUNNERS 2026 | Budget gifts under £120 | Run4Adventure",
+          "channel": "Run4Adventure",
+          "onBench": true,
+          "videoId": "MPQGwaIhLsk",
+          "url": "https://www.youtube.com/watch?v=MPQGwaIhLsk",
+          "published": "2026-12-02T20:20:59Z",
+          "views": 8636,
           "isShort": false
         }
       ]
@@ -3293,29 +3494,29 @@
     {
       "id": "yt-kw-winter",
       "topic": "Winter and cold-weather running",
-      "signal_text": "2 uploads in the last 14 days from 2 tracked channels (2 from the bench, 0 from watch channels) match this topic in the title, with 59,899 views in total (RSS). Most viewed: 'WINTER RUNS HIT DIFFERENT ❄️💙 #running #winter #motivation' by The Fashion Jogger, 54,835 views.",
+      "signal_text": "3 uploads in the last 14 days from 3 tracked channels (3 from the bench, 0 from watch channels) match this topic in the title, with 71,322 views in total (RSS). Most viewed: 'WINTER RUNS HIT DIFFERENT ❄️💙 #running #winter #motivation' by The Fashion Jogger, 59,041 views.",
       "metric": "YouTube views (RSS) summed over matching uploads published in the last 14 days",
-      "value": 59899,
+      "value": 71322,
       "change_pct": null,
       "window": "uploads published 2026-12-02 to 2026-12-16",
-      "source_name": "YouTube channel RSS feeds (6 bench + 2 watch channels: The Run Testers, Ben Parkes)",
+      "source_name": "YouTube channel RSS feeds (16 bench + 3 watch channels: Believe in the Run, The Run Testers, Ben Parkes)",
       "source_url": "https://www.youtube.com/shorts/vPvYZZ_WKq8",
-      "captured": "2026-12-16T04:17:18Z",
+      "captured": "2026-12-16T19:25:32Z",
       "stale": false,
-      "lastSuccess": "2026-12-16T04:17:18Z",
+      "lastSuccess": "2026-12-16T19:25:32Z",
       "sourceKey": "youtube_rss",
       "beat": "womens",
       "kind": "category",
-      "uploads": 2,
-      "benchUploads": 2,
+      "uploads": 3,
+      "benchUploads": 3,
       "channels": [
         "NK Medani",
+        "Run4Adventure",
         "The Fashion Jogger"
       ],
       "caveats": [
         "Keyword match on video titles; a match does not mean the video is about the brand or product.",
-        "The feed holds only each channel's latest 15 uploads; The Run Testers posted more than that in 14 days, so their counts are floors.",
-        "10 of 16 bench feeds could not be read this run."
+        "The feed holds only each channel's latest 15 uploads; Andi Renay, Believe in the Run, The Run Testers posted more than that in 14 days, so their counts are floors."
       ],
       "supporting": [
         {
@@ -3325,8 +3526,18 @@
           "videoId": "vPvYZZ_WKq8",
           "url": "https://www.youtube.com/shorts/vPvYZZ_WKq8",
           "published": "2026-12-11T17:08:58Z",
-          "views": 54835,
+          "views": 59041,
           "isShort": true
+        },
+        {
+          "title": "VJ FURY First Run Review | Is This the ULTIMATE Winter Trail Running Shoe? | Run4Adventure",
+          "channel": "Run4Adventure",
+          "onBench": true,
+          "videoId": "SnFRkX4xhdI",
+          "url": "https://www.youtube.com/watch?v=SnFRkX4xhdI",
+          "published": "2026-12-12T19:00:32Z",
+          "views": 6700,
+          "isShort": false
         },
         {
           "title": "“LOCK IN” before 2027❄️🎧💸 week of winter arc, running a 5k every day (& half marathon training??)",
@@ -3335,7 +3546,55 @@
           "videoId": "HSzzwyrnAFo",
           "url": "https://www.youtube.com/watch?v=HSzzwyrnAFo",
           "published": "2026-12-13T20:00:21Z",
-          "views": 5064,
+          "views": 5581,
+          "isShort": false
+        }
+      ]
+    },
+    {
+      "id": "yt-kw-marathon-recovery",
+      "topic": "Recovery after a marathon",
+      "signal_text": "2 uploads in the last 14 days from 1 tracked channel (2 from the bench, 0 from watch channels) match this topic in the title, with 8,621 views in total (RSS). Most viewed: 'Speed Up Recovery Fast: 10-Minute Post-Run Stretch' by Run Better with Ash, 4,691 views.",
+      "metric": "YouTube views (RSS) summed over matching uploads published in the last 14 days",
+      "value": 8621,
+      "change_pct": null,
+      "window": "uploads published 2026-12-02 to 2026-12-16",
+      "source_name": "YouTube channel RSS feeds (16 bench + 3 watch channels: Believe in the Run, The Run Testers, Ben Parkes)",
+      "source_url": "https://www.youtube.com/watch?v=dgmEf6MSHQc",
+      "captured": "2026-12-16T19:25:32Z",
+      "stale": false,
+      "lastSuccess": "2026-12-16T19:25:32Z",
+      "sourceKey": "youtube_rss",
+      "beat": "recovery",
+      "kind": "health",
+      "uploads": 2,
+      "benchUploads": 2,
+      "channels": [
+        "Run Better with Ash"
+      ],
+      "caveats": [
+        "Keyword match on video titles; a match does not mean the video is about the brand or product.",
+        "The feed holds only each channel's latest 15 uploads; Andi Renay, Believe in the Run, The Run Testers posted more than that in 14 days, so their counts are floors."
+      ],
+      "supporting": [
+        {
+          "title": "Speed Up Recovery Fast: 10-Minute Post-Run Stretch",
+          "channel": "Run Better with Ash",
+          "onBench": true,
+          "videoId": "dgmEf6MSHQc",
+          "url": "https://www.youtube.com/watch?v=dgmEf6MSHQc",
+          "published": "2026-12-12T00:15:32Z",
+          "views": 4691,
+          "isShort": false
+        },
+        {
+          "title": "15MIN Rest Day Recovery Stretch For Runners",
+          "channel": "Run Better with Ash",
+          "onBench": true,
+          "videoId": "VwYakg6CDgQ",
+          "url": "https://www.youtube.com/watch?v=VwYakg6CDgQ",
+          "published": "2026-12-06T00:15:08Z",
+          "views": 3930,
           "isShort": false
         }
       ]
